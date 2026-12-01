@@ -1,21 +1,20 @@
 {
   "schema": 1,
-  "sequence": 2026111401,
-  "name": "CoCo-Pi Raspberry Pi Launcher refresh (2026-11-14)",
-  "launcher_revision": "928d0951c20b61b6635b8bbac473f678c43efe68",
+  "sequence": 2026120101,
+  "name": "CoCo-Pi FujiDOS update (2026-12-01)",
+  "launcher_revision": "5f23c907ff64f6374a6d2672aebd414ec160661a",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "b65dcb15c1c4521ad3f3c1c5d776277dddc6a545d9c45f270f5ff737f3f653fd",
-    "source.tar.gz": "5c66c504f7d3e4544bb64f36213c931c57334f0c5dd110465138ddeabdadf4a2"
+    "scripts.tar.gz": "c4a93a8715c7ece34c5f86e9e37d2dcaf1b43575601a2ee2634eb0b4f6ce13fd",
+    "source.tar.gz": "eb7ae2c1f4763852168576939c7d227e054c815051851f7332398988046ab48c"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026111401/b65dcb15c1c4521ad3f3c1c5d776277dddc6a545d9c45f270f5ff737f3f653fd/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026111401/5c66c504f7d3e4544bb64f36213c931c57334f0c5dd110465138ddeabdadf4a2/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026120101/c4a93a8715c7ece34c5f86e9e37d2dcaf1b43575601a2ee2634eb0b4f6ce13fd/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026120101/eb7ae2c1f4763852168576939c7d227e054c815051851f7332398988046ab48c/source.tar.gz"
   },
   "changes": [
-    "Refresh the Raspberry Pi Launcher with matching CoCo3 EOU menu labels and current shared launch/cleanup helpers.",
-    "Preserve existing prepared EOU media, optional emulator preferences and USB DriveWire configuration; no new media preparation, numbered fix, reboot or SD image is required."
+    "Add FujiDOS profiles and fix-20261201-01 to build the compatible FujiNet-PC Becker backend, ROMs and example disk. Stop FujiNet-PC before applying fixes; no reflash or reboot is needed."
   ],
   "fixes": [
     {
@@ -59,6 +58,12 @@
       "description": "Refresh hosted NitrOS-9 EOU profiles and prepare new media when owner downloads are present; preserve originals and serial-server configuration. No reboot/reflash or emulator replacement.",
       "script": "scripts/cocopi-fixes/prepare-eou.sh",
       "sha256": "c5c7f0c8018961ce0237ef159f720f4126581e3f4876d636f0e933d7ac71ba93"
+    },
+    {
+      "id": "fix-20261201-01",
+      "description": "Prepare FujiDOS ROMs, example disk and compatible FujiNet-PC Becker default. Stop FujiNet-PC first; no reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/prepare-fujidos.sh",
+      "sha256": "53bf8d78175c49d24c6ef05e95c84603a938239b9b40916077e6e29bea2093d1"
     }
   ]
 }

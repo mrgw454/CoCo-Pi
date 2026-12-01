@@ -1,5 +1,14 @@
 # CoCo-Pi updates
 
+## 2026120101 — FujiDOS (December 1, 2026)
+
+Adds FujiDOS profiles and fix-20261201-01 to prepare the compatible FujiNet-PC
+Becker backend, ROMs and example disk. Stop FujiNet-PC and emulators, apply
+fixes and reopen Launcher. Internet access is required for the first native
+build. Stock optional ROM-download settings are updated; custom settings and
+existing media are preserved. No reflash or reboot is required.
+[Setup and recovery](FUJIDOS.md).
+
 ## 2026111401 — Raspberry Pi Launcher refresh — 2026-11-14
 
 Choose **Update CoCo-Pi Launcher and Build Scripts**, then close and reopen
