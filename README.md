@@ -1,5 +1,8 @@
 # CoCo-Pi
 
+2026-12-01: [FujiDOS update status](FUJIDOS.md).
+
+
 CoCo-Pi Community Edition brings Color Computer, Dragon and MC-10 emulators,
 software and development tools to Raspberry Pi OS. It is separate from the
 BMCoCo-Pi bare-metal project.
