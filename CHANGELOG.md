@@ -1,5 +1,9 @@
 # CoCo-Pi updates
 
+## 2026120201 — DiskShed (December 2, 2026)
+
+Adds DiskShed 0.4.2 for native disk-image browsing, previews, verified transfers and new-image creation. Apply CoCo-Pi Fixes to install; the initial build requires Internet access. Tested on Raspberry Pi 5. No reboot or reflash required. [DiskShed guide](https://coco-pi.net/docs/coco-pi/diskshed).
+
 ## 2026120101 — FujiDOS (December 1, 2026)
 
 Adds FujiDOS profiles and fix-20261201-01 to prepare the compatible FujiNet-PC

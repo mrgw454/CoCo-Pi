@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "sequence": 2026120101,
-  "name": "CoCo-Pi FujiDOS update (2026-12-01)",
-  "launcher_revision": "5f23c907ff64f6374a6d2672aebd414ec160661a",
+  "sequence": 2026120201,
+  "name": "CoCo-Pi DiskShed update (2026-12-02)",
+  "launcher_revision": "9a209ed565566491021d3749c9faaf79cc6e07b8",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "c4a93a8715c7ece34c5f86e9e37d2dcaf1b43575601a2ee2634eb0b4f6ce13fd",
-    "source.tar.gz": "eb7ae2c1f4763852168576939c7d227e054c815051851f7332398988046ab48c"
+    "scripts.tar.gz": "20bd7c0793192c0f3088d3e0a7b1cf8dc76e9287d150e1bac27c2ccc5524093e",
+    "source.tar.gz": "926a07385ee5ce4cb0004b08211d25cf9594f69b41e86e26189b324ecf701f18"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026120101/c4a93a8715c7ece34c5f86e9e37d2dcaf1b43575601a2ee2634eb0b4f6ce13fd/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026120101/eb7ae2c1f4763852168576939c7d227e054c815051851f7332398988046ab48c/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026120201/20bd7c0793192c0f3088d3e0a7b1cf8dc76e9287d150e1bac27c2ccc5524093e/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026120201/926a07385ee5ce4cb0004b08211d25cf9594f69b41e86e26189b324ecf701f18/source.tar.gz"
   },
   "changes": [
-    "Add FujiDOS profiles and fix-20261201-01 to build the compatible FujiNet-PC Becker backend, ROMs and example disk. Stop FujiNet-PC before applying fixes; no reflash or reboot is needed."
+    "Add DiskShed 0.4.2: native CoCo disk/image/BASIC viewer, verified transfers, new-image creation, reversible column sorting and a floppy desktop icon. Apply CoCo-Pi Fixes; no reboot or reflash required."
   ],
   "fixes": [
     {
@@ -64,6 +64,12 @@
       "description": "Prepare FujiDOS ROMs, example disk and compatible FujiNet-PC Becker default. Stop FujiNet-PC first; no reboot or reflash required.",
       "script": "scripts/cocopi-fixes/prepare-fujidos.sh",
       "sha256": "53bf8d78175c49d24c6ef05e95c84603a938239b9b40916077e6e29bea2093d1"
+    },
+    {
+      "id": "fix-20261202-01",
+      "description": "Build/install native DiskShed with disk/image/BASIC previews, verified transfers, sorting and a menu/desktop floppy icon. No reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/install-diskshed.sh",
+      "sha256": "1d83921ab2ea0d8dd62cbadbf16d2e5a03137a6da3d875020bc10bbdf80a19a2"
     }
   ]
 }
