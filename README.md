@@ -36,7 +36,7 @@ automatically rebuild installed compilers; see [CHANGELOG.md](CHANGELOG.md).
 Raspberry Pi OS updates remain separate: `sudo apt update` and
 `sudo apt full-upgrade`. Save work and reboot when an OS update requires it.
 
-**Current SD-distro update: 2026120201.** Adds DiskShed 0.4.2, a native disk-image utility. Choose **Apply CoCo-Pi Fixes** to install it; Internet access is required for the initial build. No reflash or reboot is needed. [DiskShed guide](https://coco-pi.net/docs/coco-pi/diskshed). Earlier FujiDOS fixes remain available. [FujiDOS setup](FUJIDOS.md).
+**Current SD-distro update: 2026120202.** Updates DiskShed to 0.5.0 with expanded CoCo picture previews, palette/frame choices and verified file rename. Update the Launcher/build scripts and choose **Apply CoCo-Pi Fixes**; a native rebuild may take several minutes. No reflash or reboot is needed. [DiskShed guide](https://coco-pi.net/docs/coco-pi/diskshed). Earlier fixes remain available. [FujiDOS setup](FUJIDOS.md).
 
 ## NitrOS-9 EOU
 

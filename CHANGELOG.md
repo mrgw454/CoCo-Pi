@@ -1,5 +1,16 @@
 # CoCo-Pi updates
 
+## 2026120202 — DiskShed 0.5.0 (December 2, 2026)
+
+Expands native picture previews with NIB, HR0–HR3, HRS, ART and PIX, plus VG6,
+saved HiColor and Rascan IMG. HiColor frames and NIB palettes are selectable.
+File rename saves a verified new image and preserves originals. Update the
+Launcher/build scripts, then Apply CoCo-Pi Fixes; fix-20261202-02 rebuilds the
+utility if needed. Existing cards need no reflash or reboot. Other Raspberry Pi
+models remain unverified for DiskShed; Raspberry Pi 5 is supported.
+[Usage and image-format limits](https://coco-pi.net/docs/coco-pi/diskshed).
+
+
 ## 2026120201 — DiskShed (December 2, 2026)
 
 Adds DiskShed 0.4.2 for native disk-image browsing, previews, verified transfers and new-image creation. Apply CoCo-Pi Fixes to install; the initial build requires Internet access. Tested on Raspberry Pi 5. No reboot or reflash required. [DiskShed guide](https://coco-pi.net/docs/coco-pi/diskshed).
