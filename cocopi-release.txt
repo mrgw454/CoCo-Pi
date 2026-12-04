@@ -1,1 +1,1 @@
-CoCo-Pi DiskShed 0.5.0 update (2026-12-02)
+CoCo-Pi DiskShed 0.6.0 update (2026-12-04)

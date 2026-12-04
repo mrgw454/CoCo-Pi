@@ -1,5 +1,14 @@
 # CoCo-Pi updates
 
+## 2026120401 — DiskShed 0.6.0 (December 4, 2026)
+
+Adds CoCo FLEX/FUZIX file operations, geometry, supported HDD resizing and
+new-image editing. Includes folder transfers, viewer Fit/4:3/PNG controls and
+bundled Hot CoCo. Update Launcher/build scripts, then Apply CoCo-Pi Fixes;
+fix-20261204-01 builds the utility if needed and checks a current installation.
+No reflash or reboot is required. Raspberry Pi 5 with 64-bit CoCo-Pi is supported.
+Audio is not included. [Usage and limits](https://coco-pi.net/docs/coco-pi/diskshed).
+
 ## 2026120202 — DiskShed 0.5.0 (December 2, 2026)
 
 Expands native picture previews with NIB, HR0–HR3, HRS, ART and PIX, plus VG6,

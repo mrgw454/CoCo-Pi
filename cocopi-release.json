@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "sequence": 2026120202,
-  "name": "CoCo-Pi DiskShed 0.5.0 update (2026-12-02)",
-  "launcher_revision": "fa09e2ff60346293d16d7743b3057c6f9f391896",
+  "sequence": 2026120401,
+  "name": "CoCo-Pi DiskShed 0.6.0 update (2026-12-04)",
+  "launcher_revision": "d9dd0ed28806f2c88732d16e84d094f6d29f64b6",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "d76971e19d1811f4b5f037d41bb4dda081e14f84e6bcf2effb2aea568f15b78e",
-    "source.tar.gz": "b2a18f24be4c4eacb8d607f229063577d0db86f13dbb7bc78bc8448edd14bbdf"
+    "scripts.tar.gz": "bc95a8380aa8d11786de3d409b5da711e4f9e6be9b61441dbb27e356f9817f0e",
+    "source.tar.gz": "8f4a9b600a6aa8e36fe9cb707c1aaeca0dea6ad68e335b975926b79a3cbbb457"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026120202/d76971e19d1811f4b5f037d41bb4dda081e14f84e6bcf2effb2aea568f15b78e/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026120202/b2a18f24be4c4eacb8d607f229063577d0db86f13dbb7bc78bc8448edd14bbdf/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026120401/bc95a8380aa8d11786de3d409b5da711e4f9e6be9b61441dbb27e356f9817f0e/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026120401/8f4a9b600a6aa8e36fe9cb707c1aaeca0dea6ad68e335b975926b79a3cbbb457/source.tar.gz"
   },
   "changes": [
-    "Update DiskShed to 0.5.0 with expanded CoCo picture previews and selectable HiColor frames/NIB palettes.",
-    "Rename individual files into a verified new image, preserving originals.",
-    "Apply CoCo-Pi Fixes to rebuild the native utility; no reflash or reboot is needed."
+    "DiskShed 0.6.0 adds CoCo FLEX/FUZIX file operations, disk geometry and supported HDD resizing into new images.",
+    "Copy, move, delete and rename files or supported folders; use bundled Hot CoCo, Fit, 4:3 and PNG export.",
+    "Run Apply CoCo-Pi Fixes after updating Launcher/build scripts. Audio is deferred; no reboot or reflash is needed."
   ],
   "fixes": [
     {
@@ -78,6 +78,12 @@
       "description": "Update DiskShed to 0.5.0 with expanded CoCo picture previews, palettes/HiColor frames and verified file rename. No reboot or reflash required.",
       "script": "scripts/cocopi-fixes/update-diskshed.sh",
       "sha256": "3561a008a1baffbfd2ec17fb724a41159a242bd02e3634fd47cfb5fb2094aeb5"
+    },
+    {
+      "id": "fix-20261204-01",
+      "description": "Update DiskShed to 0.6.0 with CoCo FLEX/FUZIX, geometry, verified file operations, supported HDD resizing and bundled Hot CoCo. Audio is deferred; no reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/update-diskshed-060.sh",
+      "sha256": "f8b26a0d7c9f8f3ec2210f952309d909174cf9a4ebcb0f7c60fcac9870273d24"
     }
   ]
 }

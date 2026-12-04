@@ -36,7 +36,7 @@ automatically rebuild installed compilers; see [CHANGELOG.md](CHANGELOG.md).
 Raspberry Pi OS updates remain separate: `sudo apt update` and
 `sudo apt full-upgrade`. Save work and reboot when an OS update requires it.
 
-**Current SD-distro update: 2026120202.** Updates DiskShed to 0.5.0 with expanded CoCo picture previews, palette/frame choices and verified file rename. Update the Launcher/build scripts and choose **Apply CoCo-Pi Fixes**; a native rebuild may take several minutes. No reflash or reboot is needed. [DiskShed guide](https://coco-pi.net/docs/coco-pi/diskshed). Earlier fixes remain available. [FujiDOS setup](FUJIDOS.md).
+**Current SD-distro update: 2026120401.** DiskShed 0.6.0 adds CoCo FLEX/FUZIX file operations, disk geometry, supported HDD resizing, folder transfers and verified editing into new images. Includes Fit, 4:3, PNG export and bundled Hot CoCo. Update Launcher/build scripts, then choose **Apply CoCo-Pi Fixes**; leave the native build running until it finishes. No reflash or reboot is needed. [DiskShed guide](https://coco-pi.net/docs/coco-pi/diskshed). Earlier fixes remain available. Audio is not included.
 
 ## NitrOS-9 EOU
 
