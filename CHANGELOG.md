@@ -1,5 +1,14 @@
 # CoCo-Pi updates
 
+## 2026120402 — CoCo 3 FUZIX
+
+Separate IDE and DriveWire entries under CoCo3 (XRoar), with a 6809, 512 KB,
+RGB 80-column console, DECB tools, BASIC compatibility and text games.
+DriveWire provides root/data images, date/time and outbound terminal access.
+Apply CoCo-Pi Fixes, then Prepare CoCo 3 FUZIX. Existing guest media is retained;
+no reboot or reflash is needed. See [FUZIX](FUZIX.md) for commands and prerequisites.
+
+
 ## 2026120401 — DiskShed 0.6.0 (December 4, 2026)
 
 Adds CoCo FLEX/FUZIX file operations, geometry, supported HDD resizing and

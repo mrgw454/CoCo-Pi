@@ -1,5 +1,7 @@
 # CoCo-Pi
 
+**CoCo 3 FUZIX:** separate IDE and DriveWire systems, DECB utilities, BASIC and text games. [Start, disk/time/Telnet commands and shutdown](FUZIX.md).
+
 2026-12-01: [FujiDOS update status](FUJIDOS.md).
 
 

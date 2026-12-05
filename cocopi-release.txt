@@ -1,1 +1,1 @@
-CoCo-Pi DiskShed 0.6.0 update (2026-12-04)
+CoCo-Pi CoCo 3 FUZIX update (2026-12-04)
