@@ -1,5 +1,12 @@
 # CoCo-Pi updates
 
+## 2026121002 — CoCo 3 FUZIX `-extbas` ROM fix (December 10, 2026)
+
+Fixes `fuzix_launch.py` to pass `-extbas` instead of `-bas` for `coco3.rom` on
+CoCo 3 FUZIX profiles (including the 2026121001 FUZIX MOOH42 and XRoar-AI
+`4f576ec9` release). Existing guest media and ROMs are preserved; no reflash or
+reboot is needed.
+
 ## 2026121001 — CoCo 2 MOOH 42-col FUZIX & XRoar-AI 4f576ec9 (December 10, 2026)
 
 Adds CoCo 2 MOOH 42-column FUZIX (SD boot + DriveWire data/clock/terminal) under

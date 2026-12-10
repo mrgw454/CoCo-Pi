@@ -1,19 +1,20 @@
 {
   "schema": 1,
-  "sequence": 2026121001,
-  "name": "CoCo-Pi FUZIX MOOH42 & XRoar-AI 4f576ec9 update (2026-12-10)",
-  "launcher_revision": "46bb5800ea4bb94be4b23a6bd3ff2a7c47817546",
+  "sequence": 2026121002,
+  "name": "CoCo-Pi FUZIX MOOH42, XRoar-AI 4f576ec9 & -extbas update (2026-12-10)",
+  "launcher_revision": "902e3302e18ac9ee38b7709d48f03b4b2f5cdc3c",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "a35fa0c16c78dae8cdf9424c5c13933fe63754bf9c16ddfacb99d92af0d8c240",
+    "scripts.tar.gz": "6d0a3c42364ec162302f9c43c0a0c21fc483367af91daeddcb5ea7df437339b5",
     "source.tar.gz": "cd64717dfcbd6f80af38f1ae777e308a09220821b6c2b6f2d1dbe3ac97acfc9c"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121001/a35fa0c16c78dae8cdf9424c5c13933fe63754bf9c16ddfacb99d92af0d8c240/scripts.tar.gz",
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121002/6d0a3c42364ec162302f9c43c0a0c21fc483367af91daeddcb5ea7df437339b5/scripts.tar.gz",
     "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121001/cd64717dfcbd6f80af38f1ae777e308a09220821b6c2b6f2d1dbe3ac97acfc9c/source.tar.gz"
   },
   "changes": [
+    "Fix CoCo 3 FUZIX Launcher (fuzix_launch.py) to pass -extbas instead of -bas for coco3.rom.",
     "Add CoCo 2 MOOH 42-column FUZIX (SD + DriveWire) alongside CoCo 3 IDE and DriveWire profiles.",
     "Update XRoar-AI ARM64 package to 4f576ec9 (resolves cross-thread VDG mode update crash during GDB reconnects).",
     "Update Launcher scripts and FCC FUZIX builder; existing guest media and ROMs are preserved."
