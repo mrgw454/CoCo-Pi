@@ -1,1 +1,1 @@
-CoCo-Pi CoCo 3 FUZIX update (2026-12-04)
+CoCo-Pi FUZIX MOOH42 & XRoar-AI 4f576ec9 update (2026-12-10)

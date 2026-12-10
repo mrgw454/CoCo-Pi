@@ -1,5 +1,14 @@
 # CoCo-Pi updates
 
+## 2026121001 — CoCo 2 MOOH 42-col FUZIX & XRoar-AI 4f576ec9 (December 10, 2026)
+
+Adds CoCo 2 MOOH 42-column FUZIX (SD boot + DriveWire data/clock/terminal) under
+CoCo2 (XRoar), alongside the existing CoCo 3 IDE and DriveWire profiles. Updates
+the XRoar-AI ARM64 package to `4f576ec9` (fixing the cross-thread VDG mode update
+crash during GDB reconnects) and extends the FCC FUZIX builder for MOOH32/42.
+Existing guest media and ROMs are preserved; no reflash or reboot is needed.
+
+
 ## 2026120402 — CoCo 3 FUZIX
 
 Separate IDE and DriveWire entries under CoCo3 (XRoar), with a 6809, 512 KB,

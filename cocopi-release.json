@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "sequence": 2026120402,
-  "name": "CoCo-Pi CoCo 3 FUZIX update (2026-12-04)",
-  "launcher_revision": "9add1ed65480068397b9a9df6c2d251aaa3be672",
+  "sequence": 2026121001,
+  "name": "CoCo-Pi FUZIX MOOH42 & XRoar-AI 4f576ec9 update (2026-12-10)",
+  "launcher_revision": "46bb5800ea4bb94be4b23a6bd3ff2a7c47817546",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "4f7f122257acab32a882003401d864e7ad2aa90bff3a743dac417628ba99c856",
-    "source.tar.gz": "b86f93d17762f9d59c8228bfd044d51f8888ec10afad2d40b933b1ad1f2acbf5"
+    "scripts.tar.gz": "a35fa0c16c78dae8cdf9424c5c13933fe63754bf9c16ddfacb99d92af0d8c240",
+    "source.tar.gz": "cd64717dfcbd6f80af38f1ae777e308a09220821b6c2b6f2d1dbe3ac97acfc9c"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026120402/4f7f122257acab32a882003401d864e7ad2aa90bff3a743dac417628ba99c856/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026120402/b86f93d17762f9d59c8228bfd044d51f8888ec10afad2d40b933b1ad1f2acbf5/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121001/a35fa0c16c78dae8cdf9424c5c13933fe63754bf9c16ddfacb99d92af0d8c240/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121001/cd64717dfcbd6f80af38f1ae777e308a09220821b6c2b6f2d1dbe3ac97acfc9c/source.tar.gz"
   },
   "changes": [
-    "Boot CoCo 3 FUZIX from separate IDE or DriveWire profiles with a 6809, 512 KB and an 80-column console.",
-    "Use DECB tools, BASIC compatibility, Super Star Trek and Adventure; DriveWire adds disk images, date/time and outbound terminal access.",
-    "Apply CoCo-Pi Fixes, then Prepare CoCo 3 FUZIX. Existing media is preserved; no reflash or reboot is needed."
+    "Add CoCo 2 MOOH 42-column FUZIX (SD + DriveWire) alongside CoCo 3 IDE and DriveWire profiles.",
+    "Update XRoar-AI ARM64 package to 4f576ec9 (resolves cross-thread VDG mode update crash during GDB reconnects).",
+    "Update Launcher scripts and FCC FUZIX builder; existing guest media and ROMs are preserved."
   ],
   "fixes": [
     {

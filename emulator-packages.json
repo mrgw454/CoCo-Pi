@@ -14,10 +14,10 @@
     "url": "https://downloads.coco-pi.net/coco-pi/updates/packages/xroarCoCoPi-1.12.1-1.deb"
   },
   "xroar-ai": {
-    "version": "1.13.0~git80dc8116",
-    "file": "packages/xroar-ai/xroarAICoCoPi-1.13.0-git80dc8116-1.deb",
-    "binary": "/usr/local/bin/xroar-ai-80dc8116",
-    "sha256": "15b53a593484add1b3536fb64540f701e245ac080b43fc4e2d9e9f80b937dccc",
-    "url": "https://downloads.coco-pi.net/coco-pi/updates/packages/xroarAICoCoPi-1.13.0-git80dc8116-1.deb"
+    "version": "1.13.0~git4f576ec9",
+    "file": "packages/xroar-ai/xroarAICoCoPi-1.13.0-git4f576ec9-1.deb",
+    "binary": "/usr/local/bin/xroar-ai-4f576ec9",
+    "sha256": "4756124a58e2bef93edc7c932e5687d6d18d679a7222a2d87a0e2cb296f4716d",
+    "url": "https://downloads.coco-pi.net/coco-pi/updates/packages/xroarAICoCoPi-1.13.0-git4f576ec9-1.deb"
   }
 }
