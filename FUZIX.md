@@ -1,9 +1,27 @@
-# CoCo 3 FUZIX
+# FUZIX for CoCo 2 and CoCo 3
 
 FUZIX provides a Unix-style shell on an emulated CoCo 3, with files and folders,
 command-line tools, DECB disk-image utilities, BASIC compatibility and text games.
 Both profiles use an MC6809, 512 KB RAM, normal machine speed and an RGB
 80-column light-on-black console.
+
+## CoCo 2 MOOH 42-column profile
+
+Under **CoCo2 (XRoar)**, choose **TRS-80 Color Computer 2 FUZIX MOOH 42-col
+(SD + DriveWire, 6809, 512KB)**. It uses a separate SD image and dedicated
+pyDriveWire server. The first launch prepares writable media under
+EMU/FUZIX/FCC-<version>/mooh-42; existing CoCo 3 and personal disks stay separate.
+
+This profile needs the 8 KB CoCo 2 bas13.rom and extbas11.rom files, plus a
+**64 KB SDBOOT eprom8.rom** in the shared roms folder. SDBOOT is separate from
+the stock machine ROM collection. Use the eprom8.rom build from
+[SDBOOT](https://gitlab.com/tormod/sdboot), whose source includes the bootrom
+build target. An 8 KB sdboot.bin is not the required cartridge image.
+The Launcher reports a missing prerequisite before starting the emulator.
+Keep a custom ROM unchanged and provide the matching file separately.
+
+Log in as root and run shutdown before closing the emulator. This profile has
+a 42-column console; the CoCo 3 profiles below retain their 80-column console.
 
 ## Start a system
 
