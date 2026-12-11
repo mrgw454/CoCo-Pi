@@ -38,7 +38,7 @@ automatically rebuild installed compilers; see [CHANGELOG.md](CHANGELOG.md).
 Raspberry Pi OS updates remain separate: `sudo apt update` and
 `sudo apt full-upgrade`. Save work and reboot when an OS update requires it.
 
-**Current SD-distro update: 2026121101.** Inspect complete emulator commands with **C**; improved session preparation and cleanup retain existing media and settings. Update Launcher/build scripts and reopen the Launcher. Earlier numbered fixes remain available. No reflash or reboot is needed. [Changes and fixes](CHANGELOG.md).
+**Current SD-distro update: 2026121102.** Menu selections stay visible when command previews grow; earlier command details with **C** and session improvements remain included. Existing media and settings are retained. Update Launcher/build scripts and reopen the Launcher. Earlier numbered fixes remain available. No reflash or reboot is needed. [Changes and fixes](CHANGELOG.md).
 
 ## NitrOS-9 EOU
 

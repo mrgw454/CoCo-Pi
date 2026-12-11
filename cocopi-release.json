@@ -1,22 +1,21 @@
 {
   "schema": 1,
-  "sequence": 2026121101,
-  "name": "CoCo-Pi Launcher command and session update (2026-12-11)",
-  "launcher_revision": "be28a4da09a8cabc8938b860a45483ef1f9c18ae",
+  "sequence": 2026121102,
+  "name": "CoCo-Pi Launcher menu visibility update (2026-12-11)",
+  "launcher_revision": "910863fa6665490f46d3e406e734abb0ac695885",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "db05e0c76cef501e15efc833339ce9fd8c9eef630584a2adb19e7abc84fd86a0",
-    "source.tar.gz": "06ac77b66ecf590d2b3dbf238eb66c38c987d2c2954604da6f14dc9d0dc6b47d"
+    "scripts.tar.gz": "530a0225b09ca6418c3fc77b28285e9342920bb6ae336f0557b3da2c31f64502",
+    "source.tar.gz": "15b1e4cc299d9a32ad4eb01de67bf128808f3a952af639562df3bc7c5fe22f86"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121101/db05e0c76cef501e15efc833339ce9fd8c9eef630584a2adb19e7abc84fd86a0/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121101/06ac77b66ecf590d2b3dbf238eb66c38c987d2c2954604da6f14dc9d0dc6b47d/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121102/530a0225b09ca6418c3fc77b28285e9342920bb6ae336f0557b3da2c31f64502/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121102/15b1e4cc299d9a32ad4eb01de67bf128808f3a952af639562df3bc7c5fe22f86/source.tar.gz"
   },
   "changes": [
-    "Show the complete emulator command with C; attract mode uses the same resolved command.",
-    "Improve FUZIX, EOU, FujiDOS and cassette preparation, error handling and owned-service cleanup.",
-    "Retain December 10 FUZIX systems, existing guest media, ROMs and emulator preferences. No reflash or reboot required."
+    "Keep the selected menu row visible when command previews change the available space.",
+    "Retain existing guest media, ROMs, preferences and numbered fixes. Reopen Launcher after updating; no reboot or reflash needed."
   ],
   "fixes": [
     {

@@ -1,5 +1,13 @@
 # CoCo-Pi updates
 
+## December 11, 2026 — Menu visibility follow-up (2026121102)
+
+Keep the selected category and item visible when command previews change height.
+Includes the earlier command/session improvements and numbered fixes. Update
+Launcher/build scripts and reopen Launcher. Existing media, ROMs and preferences
+are retained; no reboot, reflash or emulator rebuild is needed.
+
+
 ## December 11, 2026 — Launcher commands and session cleanup
 
 Update **2026121101** lets you press **C** on an emulator entry to inspect its

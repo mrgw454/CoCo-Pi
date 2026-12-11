@@ -1,1 +1,1 @@
-CoCo-Pi Launcher command and session update (2026-12-11)
+CoCo-Pi Launcher menu visibility update (2026-12-11)
