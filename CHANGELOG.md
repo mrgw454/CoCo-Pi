@@ -1,5 +1,20 @@
 # CoCo-Pi updates
 
+## December 11, 2026 — Launcher commands and session cleanup
+
+Update **2026121101** lets you press **C** on an emulator entry to inspect its
+complete command. Attract mode resolves commands through the same launch path.
+FUZIX, NitrOS-9 EOU, FujiDOS and MC-10 cassette entries have improved preparation,
+error reporting and session cleanup. Existing guest disks, ROMs, pyDriveWire
+configuration and emulator preferences are retained.
+
+Choose **Maintenance: Update Utilities → Update CoCo-Pi Launcher and Build
+Scripts**, then close and reopen the Launcher. Use **Apply CoCo-Pi Fixes** if
+earlier numbered fixes are also needed. No new numbered fix, emulator rebuild,
+reflash or reboot is required. The CoCo 2 MOOH42 and CoCo 3 FUZIX systems from
+December 10 remain included, with their matching source and notices.
+
+
 ## 2026121002 — CoCo 3 FUZIX `-extbas` ROM fix (December 10, 2026)
 
 Fixes `fuzix_launch.py` to pass `-extbas` instead of `-bas` for `coco3.rom` on

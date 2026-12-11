@@ -1,1 +1,1 @@
-CoCo-Pi FUZIX MOOH42, XRoar-AI 4f576ec9 & -extbas update (2026-12-10)
+CoCo-Pi Launcher command and session update (2026-12-11)
