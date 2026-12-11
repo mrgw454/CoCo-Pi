@@ -2,16 +2,16 @@
   "schema": 1,
   "sequence": 2026121101,
   "name": "CoCo-Pi Launcher command and session update (2026-12-11)",
-  "launcher_revision": "9f17e393683e3d2e90bdaceabd006a2894e21257",
+  "launcher_revision": "be28a4da09a8cabc8938b860a45483ef1f9c18ae",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "fe1c85b3d7771be7cbce3d91a6e23d23d653b7171ea24e109ea4a692c54dcf55",
-    "source.tar.gz": "093852c14010f4db2f8677ff3bb45d8e0f475c718d16dc2d232d992a880322c7"
+    "scripts.tar.gz": "db05e0c76cef501e15efc833339ce9fd8c9eef630584a2adb19e7abc84fd86a0",
+    "source.tar.gz": "06ac77b66ecf590d2b3dbf238eb66c38c987d2c2954604da6f14dc9d0dc6b47d"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121101/fe1c85b3d7771be7cbce3d91a6e23d23d653b7171ea24e109ea4a692c54dcf55/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121101/093852c14010f4db2f8677ff3bb45d8e0f475c718d16dc2d232d992a880322c7/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121101/db05e0c76cef501e15efc833339ce9fd8c9eef630584a2adb19e7abc84fd86a0/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121101/06ac77b66ecf590d2b3dbf238eb66c38c987d2c2954604da6f14dc9d0dc6b47d/source.tar.gz"
   },
   "changes": [
     "Show the complete emulator command with C; attract mode uses the same resolved command.",
