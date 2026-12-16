@@ -1,5 +1,14 @@
 # CoCo-Pi updates
 
+## December 16, 2026 — XRoar-AI c01d303b update (2026121602)
+
+Updates the XRoar-AI ARM64 package (`xroarAICoCoPi-1.14.0-gitc01d303b-1.deb`) to
+`c01d303b` (rebased onto upstream XRoar `1.13.1`/`master` with `speed.status`/
+`speed.set`, `mpi.status`/`mpi.select`, `serial.status`/`serial.read`/`serial.clear`,
+CoCo 3 GIME/MMU GDB `monitor` queries, and the GDB `MACHINE_SIGINT` race fix).
+Retains `trs80gp 2.5.9`, existing guest media, ROMs, preferences, and earlier
+numbered fixes; no reboot or reflash is needed.
+
 ## December 16, 2026 — trs80gp 2.5.9 update (2026121601)
 
 Updates `~/source/make-trs80gp.sh` to official `trs80gp 2.5.9` (December 15, 2026)

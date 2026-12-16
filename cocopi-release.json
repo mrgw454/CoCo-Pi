@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 2026121601,
-  "name": "CoCo-Pi trs80gp 2.5.9 update (2026-12-16)",
+  "sequence": 2026121602,
+  "name": "CoCo-Pi XRoar-AI c01d303b update (2026-12-16)",
   "launcher_revision": "73d376095cd6ef1299e022326a8511a79b5a488a",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
@@ -14,8 +14,8 @@
     "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121601/46407d4a496a82e946137edc5c5f05e84383a78591e02149a5d286998b4e2dce/source.tar.gz"
   },
   "changes": [
-    "Update trs80gp build/install helper and numbered fix (fix-20261216-01) to official release 2.5.9.",
-    "Retain existing guest media, ROMs, preferences and earlier numbered fixes. Run Apply CoCo-Pi Fixes to install trs80gp 2.5.9; no reboot or reflash needed."
+    "Update XRoar-AI ARM64 package to 1.14.0~gitc01d303b (rebased onto upstream XRoar 1.13.1/master with speed.status/speed.set, mpi.status/mpi.select, serial.status/read/clear, CoCo 3 GIME/MMU GDB monitor queries, and GDB reconnect race fix).",
+    "Retain trs80gp 2.5.9 (fix-20261216-01), existing guest media, ROMs, preferences and earlier numbered fixes. No reboot or reflash needed."
   ],
   "fixes": [
     {

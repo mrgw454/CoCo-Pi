@@ -1,1 +1,1 @@
-CoCo-Pi trs80gp 2.5.9 update (2026-12-16)
+CoCo-Pi XRoar-AI c01d303b update (2026-12-16)
