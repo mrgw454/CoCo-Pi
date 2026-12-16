@@ -1,5 +1,16 @@
 # CoCo-Pi updates
 
+## December 16, 2026 — trs80gp 2.5.9 update (2026121601)
+
+Updates `~/source/make-trs80gp.sh` to official `trs80gp 2.5.9` (December 15, 2026)
+with pinned SHA-512 verification and adds numbered fix `fix-20261216-01` to
+install `trs80gp 2.5.9` on existing 64-bit Raspberry Pi SD cards (retaining the
+previous `/usr/local/bin/trs80gp` as `~/source/trs80gp.previous`). Existing guest
+media, ROMs, preferences and earlier numbered fixes are retained.
+
+Choose **Maintenance: Update Utilities → Update CoCo-Pi Launcher and Build
+Scripts**, then **Apply CoCo-Pi Fixes**. No reboot or reflash is needed.
+
 ## December 11, 2026 — Menu visibility follow-up (2026121102)
 
 Keep the selected category and item visible when command previews change height.
