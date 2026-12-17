@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "sequence": 2026121701,
-  "name": "CoCo-Pi FujiDOS 1.3 update (2026-12-17)",
-  "launcher_revision": "b66f453be556318be9addd4996d9ef4081955f6d",
+  "sequence": 2026121702,
+  "name": "CoCo-Pi pyDriveWire python3 path fix (2026-12-17)",
+  "launcher_revision": "f1f4e27162defedda7d9e932d106af77da002b36",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "513d668f0524e99da67961af22c6c17d4a45d0c2c76854bdfc96eeaf61ec4b2e",
-    "source.tar.gz": "c82ba3f413f7d65ac8d5ff6441f38aa4983e732b50d02a48ca02ad0df1874ef7"
+    "scripts.tar.gz": "62dd891f910f8dd794d9965015ca08a429bcdfa6ca122e73c99e37ae0fafc70c",
+    "source.tar.gz": "ec5b43a057093f4d51e1b3208e4509f07a3731be1e473b0f07749314807195fd"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121701/513d668f0524e99da67961af22c6c17d4a45d0c2c76854bdfc96eeaf61ec4b2e/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121701/c82ba3f413f7d65ac8d5ff6441f38aa4983e732b50d02a48ca02ad0df1874ef7/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121702/62dd891f910f8dd794d9965015ca08a429bcdfa6ca122e73c99e37ae0fafc70c/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121702/ec5b43a057093f4d51e1b3208e4509f07a3731be1e473b0f07749314807195fd/source.tar.gz"
   },
   "changes": [
-    "Update make-fujidos.sh and add numbered fix fix-20261217-01 to build/install FujiDOS 1.3 (ec5b42322e988ac3eaaa9583beec2b721a371763, adding FINFO, FUJIEXP, and the 2 MB CoCo 3 GIME-Z power-up fix) and refresh the stock optional ROM download locator."
+    "Fix pyDriveWire start_pyDW.sh and stop_pyDW.sh (fix-20261217-02) to use $HOME/.pyenv/versions/3.11.2/bin/python3 (with system python3 fallback) instead of a hardcoded /home/ron path."
   ],
   "fixes": [
     {
@@ -100,6 +100,12 @@
       "description": "Update FujiDOS ROMs to 1.3 (ec5b42322e988ac3eaaa9583beec2b721a371763) and refresh the stock optional ROM download locator. No reboot or reflash required.",
       "script": "scripts/cocopi-fixes/update-fujidos-13.sh",
       "sha256": "590fcfcb979357a1f807dd86cc6f58dc22d8fbf7ac037dc5a85638bf57f6e49b"
+    },
+    {
+      "id": "fix-20261217-02",
+      "description": "Fix pyDriveWire start/stop scripts to use $HOME/.pyenv (or system python3) instead of hardcoded /home/ron. No reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/fix-pydrivewire-python.sh",
+      "sha256": "1bd46e7a36d4209cf2cfcd3455dab2842e5c1f349e5ee3645ee1e93067f1357b"
     }
   ]
 }

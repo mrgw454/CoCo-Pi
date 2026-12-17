@@ -1,5 +1,18 @@
 # CoCo-Pi updates
 
+## December 17, 2026 — pyDriveWire python3 path fix (2026121702)
+
+Updates `linux/pyDriveWire/start_pyDW.sh` and `stop_pyDW.sh` in the Launcher
+and adds numbered fix `fix-20261217-02` to update `~/pyDriveWire/start_pyDW.sh`
+and `~/pyDriveWire/stop_pyDW.sh` on existing SD cards so they resolve
+`"$HOME/.pyenv/versions/3.11.2/bin/python3"` (with a `command -v python3`
+fallback) instead of a hardcoded `/home/ron` path. Preserves `.pydrivewirerc`,
+FujiDOS 1.3 (`2026121701`), XRoar-AI `c01d303b`, `trs80gp 2.5.9`, existing
+guest media, and earlier numbered fixes.
+
+Choose **Maintenance: Update Utilities → Update CoCo-Pi Launcher and Build
+Scripts**, then **Apply CoCo-Pi Fixes**. No reboot or reflash is needed.
+
 ## December 17, 2026 — FujiDOS 1.3 update (2026121701)
 
 Updates `~/source/make-fujidos.sh` to **FujiDOS 1.3**
