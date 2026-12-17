@@ -1,5 +1,19 @@
 # CoCo-Pi updates
 
+## December 17, 2026 — FujiDOS 1.3 update (2026121701)
+
+Updates `~/source/make-fujidos.sh` to **FujiDOS 1.3**
+(`ec5b42322e988ac3eaaa9583beec2b721a371763`, Becker ROM SHA-256
+`4fae784db85f93fda9682416083a17a5c22be4a32c84480c6aa983596d3b6535`) and adds
+numbered fix `fix-20261217-01` to rebuild/install FujiDOS 1.3 ROMs on existing
+SD cards and refresh the stock optional ROM download locator. Adds `FINFO`,
+`FUJIEXP`, and the FujiDOS 1.2 2 MB CoCo 3 GIME-Z power-up fix. Retains
+XRoar-AI `c01d303b`, `trs80gp 2.5.9`, existing guest media, preferences, and
+earlier numbered fixes.
+
+Choose **Maintenance: Update Utilities → Update CoCo-Pi Launcher and Build
+Scripts**, then **Apply CoCo-Pi Fixes**. No reboot or reflash is needed.
+
 ## December 16, 2026 — XRoar-AI c01d303b update (2026121602)
 
 Updates the XRoar-AI ARM64 package (`xroarAICoCoPi-1.14.0-gitc01d303b-1.deb`) to

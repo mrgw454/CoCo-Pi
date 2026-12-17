@@ -1,21 +1,20 @@
 {
   "schema": 1,
-  "sequence": 2026121602,
-  "name": "CoCo-Pi XRoar-AI c01d303b update (2026-12-16)",
-  "launcher_revision": "73d376095cd6ef1299e022326a8511a79b5a488a",
+  "sequence": 2026121701,
+  "name": "CoCo-Pi FujiDOS 1.3 update (2026-12-17)",
+  "launcher_revision": "b66f453be556318be9addd4996d9ef4081955f6d",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "304bf84d094945af6715ba1d45440d97b6fd966578e04dab0d4135aede046bb6",
-    "source.tar.gz": "46407d4a496a82e946137edc5c5f05e84383a78591e02149a5d286998b4e2dce"
+    "scripts.tar.gz": "513d668f0524e99da67961af22c6c17d4a45d0c2c76854bdfc96eeaf61ec4b2e",
+    "source.tar.gz": "c82ba3f413f7d65ac8d5ff6441f38aa4983e732b50d02a48ca02ad0df1874ef7"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121601/304bf84d094945af6715ba1d45440d97b6fd966578e04dab0d4135aede046bb6/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121601/46407d4a496a82e946137edc5c5f05e84383a78591e02149a5d286998b4e2dce/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121701/513d668f0524e99da67961af22c6c17d4a45d0c2c76854bdfc96eeaf61ec4b2e/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121701/c82ba3f413f7d65ac8d5ff6441f38aa4983e732b50d02a48ca02ad0df1874ef7/source.tar.gz"
   },
   "changes": [
-    "Update XRoar-AI ARM64 package to 1.14.0~gitc01d303b (rebased onto upstream XRoar 1.13.1/master with speed.status/speed.set, mpi.status/mpi.select, serial.status/read/clear, CoCo 3 GIME/MMU GDB monitor queries, and GDB reconnect race fix).",
-    "Retain trs80gp 2.5.9 (fix-20261216-01), existing guest media, ROMs, preferences and earlier numbered fixes. No reboot or reflash needed."
+    "Update make-fujidos.sh and add numbered fix fix-20261217-01 to build/install FujiDOS 1.3 (ec5b42322e988ac3eaaa9583beec2b721a371763, adding FINFO, FUJIEXP, and the 2 MB CoCo 3 GIME-Z power-up fix) and refresh the stock optional ROM download locator."
   ],
   "fixes": [
     {
@@ -95,6 +94,12 @@
       "description": "Update trs80gp to 2.5.9 from the official verified archive; retain previous binary as ~/source/trs80gp.previous. No reboot or reflash required.",
       "script": "scripts/cocopi-fixes/update-trs80gp-259.sh",
       "sha256": "66169fb6116ba74be694d6fc4570ecd2473ed4971a79c5fcd569956e2ce1356a"
+    },
+    {
+      "id": "fix-20261217-01",
+      "description": "Update FujiDOS ROMs to 1.3 (ec5b42322e988ac3eaaa9583beec2b721a371763) and refresh the stock optional ROM download locator. No reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/update-fujidos-13.sh",
+      "sha256": "590fcfcb979357a1f807dd86cc6f58dc22d8fbf7ac037dc5a85638bf57f6e49b"
     }
   ]
 }
