@@ -1,5 +1,14 @@
 # CoCo-Pi updates
 
+## December 18, 2026 — DWX, COCOID & MemTest utilities (2026121802)
+
+Adds numbered fix `fix-20261218-01` (`scripts/cocopi-fixes/install-coco-utils.sh`)
+to install `DWX.DSK` (with `AUTOEXEC.BAS` running `DWX`), `COCOID.DSK` (`v0.3.0`),
+`MEMT12.DSK` (`coco12-memtest`), and `MEMT2023.DSK` (`CoCo3_MemTest2023-8MB` `v1.24`)
+into `/media/share1/DW4/UTILS/` and `/media/share1/DW4/DWX/DWX.dsk`, and updates
+existing `~/.pydrivewirerc` from `DWTERM.dsk` to `/media/share1/DW4/DWX/DWX.dsk`
+with `/media/share1` as the default `dw server setdir` folder. Supersedes `2026121801`.
+
 ## December 17, 2026 — pyDriveWire python3 path fix (2026121702)
 
 Updates `linux/pyDriveWire/start_pyDW.sh` and `stop_pyDW.sh` in the Launcher
