@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "sequence": 2026121702,
-  "name": "CoCo-Pi pyDriveWire python3 path fix (2026-12-17)",
-  "launcher_revision": "f1f4e27162defedda7d9e932d106af77da002b36",
+  "sequence": 2026121801,
+  "name": "CoCo-Pi DWX, COCOID & MemTest utilities (2026-12-18)",
+  "launcher_revision": "cafa25f1bfc4be4c90e3b31906d12eeaf6f374e0",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "62dd891f910f8dd794d9965015ca08a429bcdfa6ca122e73c99e37ae0fafc70c",
+    "scripts.tar.gz": "40ce687d293ce466472d83332edc91b2155126c64b4af3328b9a6bbc23e50042",
     "source.tar.gz": "ec5b43a057093f4d51e1b3208e4509f07a3731be1e473b0f07749314807195fd"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121702/62dd891f910f8dd794d9965015ca08a429bcdfa6ca122e73c99e37ae0fafc70c/scripts.tar.gz",
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121801/40ce687d293ce466472d83332edc91b2155126c64b4af3328b9a6bbc23e50042/scripts.tar.gz",
     "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121702/ec5b43a057093f4d51e1b3208e4509f07a3731be1e473b0f07749314807195fd/source.tar.gz"
   },
   "changes": [
-    "Fix pyDriveWire start_pyDW.sh and stop_pyDW.sh (fix-20261217-02) to use $HOME/.pyenv/versions/3.11.2/bin/python3 (with system python3 fallback) instead of a hardcoded /home/ron path."
+    "Install DWX.DSK (with AUTOEXEC.BAS), COCOID.DSK, MEMT12.DSK, and MEMT2023.DSK into /media/share1/DW4/UTILS/ and /media/share1/DW4/DWX/DWX.dsk (fix-20261218-01), and update existing .pydrivewirerc from DWTERM.dsk to DWX.dsk + /media/share1."
   ],
   "fixes": [
     {
@@ -106,6 +106,12 @@
       "description": "Fix pyDriveWire start/stop scripts to use $HOME/.pyenv (or system python3) instead of hardcoded /home/ron. No reboot or reflash required.",
       "script": "scripts/cocopi-fixes/fix-pydrivewire-python.sh",
       "sha256": "1bd46e7a36d4209cf2cfcd3455dab2842e5c1f349e5ee3645ee1e93067f1357b"
+    },
+    {
+      "id": "fix-20261218-01",
+      "description": "Install DWX.DSK, COCOID.DSK, MEMT12.DSK, and MEMT2023.DSK into /media/share1/DW4/UTILS/ and /media/share1/DW4/DWX/DWX.dsk, and update .pydrivewirerc if still pointing to DWTERM.dsk. No reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/install-coco-utils.sh",
+      "sha256": "7384f81bd23666a61ee6965d65f16c566cd22ba567e813c1a4c18ab6cc130262"
     }
   ]
 }
