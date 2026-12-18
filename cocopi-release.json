@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "sequence": 2026121801,
-  "name": "CoCo-Pi DWX, COCOID & MemTest utilities (2026-12-18)",
+  "sequence": 2026121802,
+  "name": "CoCo-Pi DWX AUTOEXEC, COCOID & MemTest utilities (2026-12-18)",
   "launcher_revision": "cafa25f1bfc4be4c90e3b31906d12eeaf6f374e0",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "40ce687d293ce466472d83332edc91b2155126c64b4af3328b9a6bbc23e50042",
+    "scripts.tar.gz": "d57b0ced367126c9026e3ab717a0749432eddc6a5db9cb38c9a011c4e7e61ff4",
     "source.tar.gz": "ec5b43a057093f4d51e1b3208e4509f07a3731be1e473b0f07749314807195fd"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121801/40ce687d293ce466472d83332edc91b2155126c64b4af3328b9a6bbc23e50042/scripts.tar.gz",
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121802/d57b0ced367126c9026e3ab717a0749432eddc6a5db9cb38c9a011c4e7e61ff4/scripts.tar.gz",
     "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121702/ec5b43a057093f4d51e1b3208e4509f07a3731be1e473b0f07749314807195fd/source.tar.gz"
   },
   "changes": [
-    "Install DWX.DSK (with AUTOEXEC.BAS), COCOID.DSK, MEMT12.DSK, and MEMT2023.DSK into /media/share1/DW4/UTILS/ and /media/share1/DW4/DWX/DWX.dsk (fix-20261218-01), and update existing .pydrivewirerc from DWTERM.dsk to DWX.dsk + /media/share1."
+    "Fix AUTOEXEC.BAS in DWX.DSK to RUN \"DWX\" (2026121802), and install DWX.DSK, COCOID.DSK, MEMT12.DSK, and MEMT2023.DSK into /media/share1/DW4/UTILS/ and /media/share1/DW4/DWX/DWX.dsk (fix-20261218-01)."
   ],
   "fixes": [
     {

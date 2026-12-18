@@ -1,1 +1,1 @@
-CoCo-Pi DWX, COCOID & MemTest utilities (2026-12-18)
+CoCo-Pi DWX AUTOEXEC, COCOID & MemTest utilities (2026-12-18)
