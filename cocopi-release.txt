@@ -1,1 +1,1 @@
-CoCo-Pi DWX program launching and CoCoIO update (2026-12-22)
+CoCo-Pi ugBASIC 1.18.2 compiler update (2026-12-22)

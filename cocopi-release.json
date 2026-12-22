@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "sequence": 2026122201,
-  "name": "CoCo-Pi DWX program launching and CoCoIO update (2026-12-22)",
-  "launcher_revision": "de7f62accdfc9272acae03575991454e18bf49fb",
+  "sequence": 2026122202,
+  "name": "CoCo-Pi ugBASIC 1.18.2 compiler update (2026-12-22)",
+  "launcher_revision": "7eebdded9dc6a1afbde3585002502154f61c7d1f",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "e71b4e603f7754ee53c09d266491e41732f877b4e1d1aea3f09c00f564a58d54",
-    "source.tar.gz": "66aae1122b93b6b3e8a0cd32310eb1e27bb0761e34dfbc6e06f039e2b1670aa7"
+    "scripts.tar.gz": "594db39d09dd88525077f3e008b7d8a781cb89ec774ea4a52741b5a6956999df",
+    "source.tar.gz": "3ce84cc145e5ad176156116296da238c77758a61c6256a36f831ce67ca1986e8"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122201/e71b4e603f7754ee53c09d266491e41732f877b4e1d1aea3f09c00f564a58d54/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122201/66aae1122b93b6b3e8a0cd32310eb1e27bb0761e34dfbc6e06f039e2b1670aa7/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122202/594db39d09dd88525077f3e008b7d8a781cb89ec774ea4a52741b5a6956999df/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122202/3ce84cc145e5ad176156116296da238c77758a61c6256a36f831ce67ca1986e8/source.tar.gz"
   },
   "changes": [
-    "Update DriveWire Explorer program launching, CoCoIO binary loading and file selection after sorting.",
-    "Include a checked DWX disk, matching sources, and a portable Install or refresh DWX browser disk menu; optional DOS ROMs remain separate.",
-    "Keep DriveWire settings and personal media; back up replaced browser disks. Apply the numbered fix, remount the disk and reload DWX. No reboot or reflash required."
+    "Install ugBASIC 1.18.2 stable and beta ARM64 compilers for CoCo, CoCo 3, Dragon 32 and Dragon 64.",
+    "Include matching source snapshots and build recipes; retain rollback copies of replaced compilers and existing BASIC projects.",
+    "Update Launcher and build scripts, then Apply CoCo-Pi Fixes. No local compiler rebuild, reboot or reflash required."
   ],
   "fixes": [
     {
@@ -120,6 +120,12 @@
       "description": "Update DWX program launching and CoCoIO binary loading/sorting; retain old disks and DriveWire settings. No reboot or reflash required.",
       "script": "scripts/cocopi-fixes/update-dwx.sh",
       "sha256": "b6b90b1c36e6361ba7ff0e8f07201f24d18dfebc28d6a6fd24ec18be3849e99e"
+    },
+    {
+      "id": "fix-20261222-02",
+      "description": "Install ugBASIC 1.18.2 stable/beta CoCo and Dragon ARM64 compilers; retain rollback copies. No reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/update-ugbasic.sh",
+      "sha256": "7949a0998ba59427fe6cb1d5367cc3d874500c6a206f3c9df653bbf52760c168"
     }
   ]
 }

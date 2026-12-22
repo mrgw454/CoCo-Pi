@@ -1,5 +1,16 @@
 # CoCo-Pi updates
 
+## 2026-12-22 — ugBASIC 1.18.2 compiler update (2026122202)
+
+- Adds numbered fix `fix-20261222-02` with stable and beta ARM64 compilers for
+  CoCo, CoCo 3, Dragon 32 and Dragon 64. No local compiler rebuild is needed.
+- Includes matching source/dependency snapshots and pinned build recipes.
+- Verifies downloads and sample compilation before installing; keeps rollback
+  copies of replaced compilers. Existing BASIC projects and other tools remain.
+
+Update Launcher/build scripts, then **Apply CoCo-Pi Fixes**. No reboot, reflash
+or replacement RC6 SD image is required.
+
 ## 2026-12-22 — DWX reliability update (2026122201)
 
 - Fixes intermittent DWX BASIC/binary program-launch errors and improves

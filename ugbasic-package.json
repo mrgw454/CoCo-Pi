@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "version": "1.18.2",
+  "architecture": "arm64",
+  "revisions": {
+    "main": "5ce4351ea950018adb81e6d64c77542f2987dc76",
+    "beta": "a4cf607281c228702db2ca2ce1a21333512f8a36"
+  },
+  "binaries": {
+    "ugbc.coco": "79da4b9b8d3d2e5ad68ae3172d50c14a4ea9bf2409f5186db334a3cbe68996c6",
+    "ugbc.coco3": "0d0867f0aeef58d8aa24ff35bb5d42202e13b2d512071ed965e978df7735dac8",
+    "ugbc.d32": "1ede9e709cb577eaa9e5a46906ec6e2236cedefc2fba149f48a2250512687987",
+    "ugbc.d64": "67b8273b31f2b17f11d5212482cd5cbbae91f582b868331aec4b10a2a6eca0ee",
+    "ugbc.coco.beta": "642a29c43b82250229804bdfacac270c7cf66a33db5470611dcf0b5fe6f5cb55",
+    "ugbc.coco3.beta": "78b8459ffa1c20fa3dae7fd512307a72300e9d53860d198b7a99e7f8f8a97782",
+    "ugbc.d32.beta": "1586ec4256c58b048aa1b2692c46a1c81827a20ed6df258ecf5976e8572866b2",
+    "ugbc.d64.beta": "d1cf5ea54f7fa2f126af90e4de7d41ff6bef4dc1d9113db78d64b094a778f312"
+  },
+  "sha256": "00f3b079d2be574a5d47ca852383cdc3531a20a1e067669c51fdfa7accb4e51b",
+  "bytes": 24840434,
+  "url": "https://downloads.coco-pi.net/coco-pi/updates/packages/ugbasic/00f3b079d2be574a5d47ca852383cdc3531a20a1e067669c51fdfa7accb4e51b/ugbasic-1.18.2-arm64-20261222.tar.gz"
+}

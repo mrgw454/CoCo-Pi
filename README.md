@@ -38,12 +38,13 @@ automatically rebuild installed compilers; see [CHANGELOG.md](CHANGELOG.md).
 Raspberry Pi OS updates remain separate: `sudo apt update` and
 `sudo apt full-upgrade`. Save work and reboot when an OS update requires it.
 
-**Current SD-distro update: 2026122201.** Updates DWX program launching and
-CoCoIO binary loading/sorting, with a browser-only disk and matching sources.
-Run the Launcher/build-script update, then **Apply CoCo-Pi Fixes**. Old managed
-DWX disks are backed up; DriveWire settings and personal media are retained.
-Remount the new disk and reload DWX. No reboot or reflash is needed.
-[DWX setup and DOS-ROM requirements](DWX.md) · [Changes and fixes](CHANGELOG.md).
+**Current SD-distro update: 2026122202.** Installs ugBASIC 1.18.2 stable and
+beta ARM64 compilers for CoCo, CoCo 3, Dragon 32 and Dragon 64. Update Launcher
+and build scripts, then **Apply CoCo-Pi Fixes**. Prepared binaries and matching
+source snapshots are included, with rollback copies of replaced compilers.
+Existing BASIC projects and other tools are retained. No local compiler rebuild,
+reboot, reflash or new RC6 SD image is required.
+[Changes and fixes](CHANGELOG.md) · [Downloads and checksums](https://coco-pi.net/docs/coco-pi/downloads).
 
 ## NitrOS-9 EOU
 
