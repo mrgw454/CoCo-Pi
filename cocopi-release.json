@@ -6,12 +6,12 @@
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "594db39d09dd88525077f3e008b7d8a781cb89ec774ea4a52741b5a6956999df",
-    "source.tar.gz": "3ce84cc145e5ad176156116296da238c77758a61c6256a36f831ce67ca1986e8"
+    "scripts.tar.gz": "e3d8e6347bdeaa1b8d575a3141a2efda17dbdbbb396fce122bf1cfb014b271c3",
+    "source.tar.gz": "37dcf5de554e15ddd10f321a8a5375dd5d5f26594a88d87565f513c9964960b7"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122202/594db39d09dd88525077f3e008b7d8a781cb89ec774ea4a52741b5a6956999df/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122202/3ce84cc145e5ad176156116296da238c77758a61c6256a36f831ce67ca1986e8/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122202/e3d8e6347bdeaa1b8d575a3141a2efda17dbdbbb396fce122bf1cfb014b271c3/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122202/37dcf5de554e15ddd10f321a8a5375dd5d5f26594a88d87565f513c9964960b7/source.tar.gz"
   },
   "changes": [
     "Install ugBASIC 1.18.2 stable and beta ARM64 compilers for CoCo, CoCo 3, Dragon 32 and Dragon 64.",
