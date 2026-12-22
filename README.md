@@ -38,7 +38,8 @@ automatically rebuild installed compilers; see [CHANGELOG.md](CHANGELOG.md).
 Raspberry Pi OS updates remain separate: `sudo apt update` and
 `sudo apt full-upgrade`. Save work and reboot when an OS update requires it.
 
-**Current SD-distro update: 2026122202.** Installs ugBASIC 1.18.2 stable and
+**Current SD-distro update: 2026122203.** Corrects completion checks for installed
+FujiDOS 1.3 and handles Ctrl+C cleanly. It retains ugBASIC 1.18.2 stable and
 beta ARM64 compilers for CoCo, CoCo 3, Dragon 32 and Dragon 64. Update Launcher
 and build scripts, then **Apply CoCo-Pi Fixes**. Prepared binaries and matching
 source snapshots are included, with rollback copies of replaced compilers.

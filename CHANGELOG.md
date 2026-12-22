@@ -1,5 +1,19 @@
 # CoCo-Pi updates
 
+## 2026-12-22 — Updater compatibility and cancellation (2026122203)
+
+- Recognizes FujiDOS 1.3 with the prepared FujiNet backend, avoiding a needless
+  rebuild of an already completed fix.
+- Avoids check-mode probes of older scripts that do not support them.
+- Ctrl+C cancels the command cleanly and retains completed fixes.
+- Retains the prepared ugBASIC 1.18.2 compilers, matching sources and earlier
+  numbered fixes. No reflash or reboot is required.
+
+If an older updater starts the redundant FujiNet build, cancel it with Ctrl+C,
+reopen Launcher, update Launcher/build scripts, then Apply CoCo-Pi Fixes.
+Apply checks all numbered fixes; genuinely missing older components can still
+require downloads or compilation. ugBASIC uses the prepared ARM64 binaries.
+
 ## 2026-12-22 — ugBASIC 1.18.2 compiler update (2026122202)
 
 - Adds numbered fix `fix-20261222-02` with stable and beta ARM64 compilers for

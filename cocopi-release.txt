@@ -1,1 +1,1 @@
-CoCo-Pi ugBASIC 1.18.2 compiler update (2026-12-22)
+CoCo-Pi updater compatibility and cancellation repair (2026-12-22)

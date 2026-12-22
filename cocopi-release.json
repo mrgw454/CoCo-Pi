@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "sequence": 2026122202,
-  "name": "CoCo-Pi ugBASIC 1.18.2 compiler update (2026-12-22)",
-  "launcher_revision": "7eebdded9dc6a1afbde3585002502154f61c7d1f",
+  "sequence": 2026122203,
+  "name": "CoCo-Pi updater compatibility and cancellation repair (2026-12-22)",
+  "launcher_revision": "f3919eaeada7075deceb594d689815319439b980",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "e3d8e6347bdeaa1b8d575a3141a2efda17dbdbbb396fce122bf1cfb014b271c3",
-    "source.tar.gz": "37dcf5de554e15ddd10f321a8a5375dd5d5f26594a88d87565f513c9964960b7"
+    "scripts.tar.gz": "e8afc48eb6a54919a1892bdaaec9df8a3d0bb73f8342910bfadb4732c909eb0b",
+    "source.tar.gz": "03d6a728d864a8945496439b266ed1a4bbf190cb9bc35966133c177400713a22"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122202/e3d8e6347bdeaa1b8d575a3141a2efda17dbdbbb396fce122bf1cfb014b271c3/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122202/37dcf5de554e15ddd10f321a8a5375dd5d5f26594a88d87565f513c9964960b7/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122203/e8afc48eb6a54919a1892bdaaec9df8a3d0bb73f8342910bfadb4732c909eb0b/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122203/03d6a728d864a8945496439b266ed1a4bbf190cb9bc35966133c177400713a22/source.tar.gz"
   },
   "changes": [
-    "Install ugBASIC 1.18.2 stable and beta ARM64 compilers for CoCo, CoCo 3, Dragon 32 and Dragon 64.",
-    "Include matching source snapshots and build recipes; retain rollback copies of replaced compilers and existing BASIC projects.",
-    "Update Launcher and build scripts, then Apply CoCo-Pi Fixes. No local compiler rebuild, reboot or reflash required."
+    "Recognize installed FujiDOS 1.3 without rebuilding the already prepared FujiNet backend.",
+    "Avoid probing older fixes that do not support check mode; keep completed fixes and user settings.",
+    "Handle Ctrl+C cleanly and retain the prepared ugBASIC 1.18.2 compilers, sources, and previous updates. No reboot or reflash required."
   ],
   "fixes": [
     {
