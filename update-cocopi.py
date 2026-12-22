@@ -20,7 +20,8 @@ MANIFEST_URL = "https://raw.githubusercontent.com/mrgw454/CoCo-Pi/main/cocopi-re
 DOWNLOAD_PREFIX = "https://downloads.coco-pi.net/coco-pi/updates/"
 # This immutable historical installer ignores --check and copies media.
 # Never probe it: a check would silently reinstall the older DWX disk.
-LEGACY_NO_CHECK_FIXES = {"fix-20261218-01"}
+LEGACY_NO_CHECK_FIXES = {"fix-20261217-02", "fix-20261218-01"}
+FUJIDOS_TEST_DISK = Path("/media/share1/EMU/FujiDOS/fdtests.dsk")
 
 
 def validate_download_url(url):
@@ -103,8 +104,6 @@ def apply_payloads(repo, home, release, check=False):
         raise ValueError("Release identity changed at the installed sequence; refusing to overwrite runtime files")
     print(f"Validated {release['name']}", flush=True)
     print("Installed: " + (installed["name"] if installed else "no versioned release"), flush=True)
-    for change in release.get("changes", []):
-        print("  - " + change, flush=True)
     if check:
         return
     if installed == release:
@@ -181,6 +180,34 @@ def download(url,target,expected=None):
                 raise ValueError('Checksum mismatch: '+target.name)
 
 
+def fix_is_current(home, fix, release):
+    """Probe immutable fixes without treating a supported newer ROM as damage."""
+    def probe(item):
+        script = home / item['script']
+        if hashlib.sha256(script.read_bytes()).hexdigest() != item['sha256']:
+            raise ValueError('Fix script differs from this release: ' + item['id'])
+        return subprocess.run(['bash', str(script), '--check'],
+                              stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
+
+    if probe(fix):
+        return True
+    if fix['id'] != 'fix-20261201-01':
+        return False
+    # December 1 pins the original FujiDOS ROM. December 17 legitimately
+    # replaces it with 1.3. Retain the original backend/disk checks as well.
+    newer = next((item for item in release.get('fixes', [])
+                  if item['id'] == 'fix-20261217-01'), None)
+    if newer is None or not probe(newer):
+        return False
+    backend = home / '.local/share/cocopi/fujinet-pc-CoCo/current'
+    try:
+        return (os.access(backend / 'fujinet', os.X_OK)
+                and '0e86afb-clock-context-v1' in (backend / 'LAUNCHER-BUILD.txt').read_text()
+                and (backend / 'SD/EMU/FujiDOS/fdtests.dsk').read_bytes() == FUJIDOS_TEST_DISK.read_bytes())
+    except OSError:
+        return False
+
+
 def apply_fixes(home, release):
     ledger=home/'update/cocopi-fixes.txt';ledger.parent.mkdir(parents=True,exist_ok=True)
     done=set(ledger.read_text().splitlines()) if ledger.exists() else set()
@@ -189,7 +216,7 @@ def apply_fixes(home, release):
         if hashlib.sha256(script.read_bytes()).hexdigest()!=fix['sha256']:
             raise ValueError('Fix script differs from this release: '+fix['id'])
         legacy=fix['id'] in LEGACY_NO_CHECK_FIXES
-        checked=fix['id'] in done if legacy else subprocess.run(['bash',str(script),'--check'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0
+        checked=fix['id'] in done if legacy else fix_is_current(home,fix,release)
         if fix['id'] in done and checked:
             print('Already complete: '+fix['id']+' — '+fix['description'],flush=True)
             continue
@@ -197,7 +224,7 @@ def apply_fixes(home, release):
         result=subprocess.run(['bash',str(script)],env={**os.environ,'HOME':str(home)})
         if result.returncode:
             raise ValueError('FAILED: '+fix['id']+'; not marked complete. Correct the error and retry Apply CoCo-Pi Fixes.')
-        if not legacy and subprocess.run(['bash',str(script),'--check'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode:
+        if not legacy and not fix_is_current(home,fix,release):
             raise ValueError('FAILED post-install check: '+fix['id']+'; not marked complete')
         record_update(home,release,event='fix-applied',fix=fix['id'])
         if fix['id'] not in done:
@@ -241,5 +268,8 @@ def main():
 
 if __name__=='__main__':
     try:main()
+    except KeyboardInterrupt:
+        print('\nCoCo-Pi update cancelled. Completed fixes were retained; retry checks the unfinished fix.',file=sys.stderr)
+        raise SystemExit(130)
     except (OSError,ValueError,KeyError,subprocess.CalledProcessError) as error:
         raise SystemExit('CoCo-Pi update stopped: '+str(error))
