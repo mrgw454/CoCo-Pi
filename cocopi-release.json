@@ -1,20 +1,22 @@
 {
   "schema": 1,
-  "sequence": 2026121802,
-  "name": "CoCo-Pi DWX AUTOEXEC, COCOID & MemTest utilities (2026-12-18)",
-  "launcher_revision": "cafa25f1bfc4be4c90e3b31906d12eeaf6f374e0",
+  "sequence": 2026122201,
+  "name": "CoCo-Pi DWX program launching and CoCoIO update (2026-12-22)",
+  "launcher_revision": "de7f62accdfc9272acae03575991454e18bf49fb",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "d57b0ced367126c9026e3ab717a0749432eddc6a5db9cb38c9a011c4e7e61ff4",
-    "source.tar.gz": "ec5b43a057093f4d51e1b3208e4509f07a3731be1e473b0f07749314807195fd"
+    "scripts.tar.gz": "e71b4e603f7754ee53c09d266491e41732f877b4e1d1aea3f09c00f564a58d54",
+    "source.tar.gz": "66aae1122b93b6b3e8a0cd32310eb1e27bb0761e34dfbc6e06f039e2b1670aa7"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121802/d57b0ced367126c9026e3ab717a0749432eddc6a5db9cb38c9a011c4e7e61ff4/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026121702/ec5b43a057093f4d51e1b3208e4509f07a3731be1e473b0f07749314807195fd/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122201/e71b4e603f7754ee53c09d266491e41732f877b4e1d1aea3f09c00f564a58d54/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122201/66aae1122b93b6b3e8a0cd32310eb1e27bb0761e34dfbc6e06f039e2b1670aa7/source.tar.gz"
   },
   "changes": [
-    "Fix AUTOEXEC.BAS in DWX.DSK to RUN \"DWX\" (2026121802), and install DWX.DSK, COCOID.DSK, MEMT12.DSK, and MEMT2023.DSK into /media/share1/DW4/UTILS/ and /media/share1/DW4/DWX/DWX.dsk (fix-20261218-01)."
+    "Update DriveWire Explorer program launching, CoCoIO binary loading and file selection after sorting.",
+    "Include a checked DWX disk, matching sources, and a portable Install or refresh DWX browser disk menu; optional DOS ROMs remain separate.",
+    "Keep DriveWire settings and personal media; back up replaced browser disks. Apply the numbered fix, remount the disk and reload DWX. No reboot or reflash required."
   ],
   "fixes": [
     {
@@ -112,6 +114,12 @@
       "description": "Install DWX.DSK, COCOID.DSK, MEMT12.DSK, and MEMT2023.DSK into /media/share1/DW4/UTILS/ and /media/share1/DW4/DWX/DWX.dsk, and update .pydrivewirerc if still pointing to DWTERM.dsk. No reboot or reflash required.",
       "script": "scripts/cocopi-fixes/install-coco-utils.sh",
       "sha256": "7384f81bd23666a61ee6965d65f16c566cd22ba567e813c1a4c18ab6cc130262"
+    },
+    {
+      "id": "fix-20261222-01",
+      "description": "Update DWX program launching and CoCoIO binary loading/sorting; retain old disks and DriveWire settings. No reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/update-dwx.sh",
+      "sha256": "b6b90b1c36e6361ba7ff0e8f07201f24d18dfebc28d6a6fd24ec18be3849e99e"
     }
   ]
 }

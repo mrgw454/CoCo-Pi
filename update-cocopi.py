@@ -18,6 +18,9 @@ import urllib.request
 REPOSITORY = "https://github.com/mrgw454/CoCo-Pi"
 MANIFEST_URL = "https://raw.githubusercontent.com/mrgw454/CoCo-Pi/main/cocopi-release.json"
 DOWNLOAD_PREFIX = "https://downloads.coco-pi.net/coco-pi/updates/"
+# This immutable historical installer ignores --check and copies media.
+# Never probe it: a check would silently reinstall the older DWX disk.
+LEGACY_NO_CHECK_FIXES = {"fix-20261218-01"}
 
 
 def validate_download_url(url):
@@ -185,7 +188,8 @@ def apply_fixes(home, release):
         script=home/fix['script']
         if hashlib.sha256(script.read_bytes()).hexdigest()!=fix['sha256']:
             raise ValueError('Fix script differs from this release: '+fix['id'])
-        checked=subprocess.run(['bash',str(script),'--check'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0
+        legacy=fix['id'] in LEGACY_NO_CHECK_FIXES
+        checked=fix['id'] in done if legacy else subprocess.run(['bash',str(script),'--check'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0
         if fix['id'] in done and checked:
             print('Already complete: '+fix['id']+' — '+fix['description'],flush=True)
             continue
@@ -193,7 +197,7 @@ def apply_fixes(home, release):
         result=subprocess.run(['bash',str(script)],env={**os.environ,'HOME':str(home)})
         if result.returncode:
             raise ValueError('FAILED: '+fix['id']+'; not marked complete. Correct the error and retry Apply CoCo-Pi Fixes.')
-        if subprocess.run(['bash',str(script),'--check'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode:
+        if not legacy and subprocess.run(['bash',str(script),'--check'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode:
             raise ValueError('FAILED post-install check: '+fix['id']+'; not marked complete')
         record_update(home,release,event='fix-applied',fix=fix['id'])
         if fix['id'] not in done:

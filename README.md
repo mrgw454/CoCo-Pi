@@ -38,7 +38,12 @@ automatically rebuild installed compilers; see [CHANGELOG.md](CHANGELOG.md).
 Raspberry Pi OS updates remain separate: `sudo apt update` and
 `sudo apt full-upgrade`. Save work and reboot when an OS update requires it.
 
-**Current SD-distro update: 2026121601.** Updates the `trs80gp` build/install helper and adds numbered fix `fix-20261216-01` to install official `trs80gp 2.5.9` (preserving the prior binary as `~/source/trs80gp.previous`). Existing media and settings are retained. Update Launcher/build scripts, then run **Apply CoCo-Pi Fixes**. No reflash or reboot is needed. [Changes and fixes](CHANGELOG.md).
+**Current SD-distro update: 2026122201.** Updates DWX program launching and
+CoCoIO binary loading/sorting, with a browser-only disk and matching sources.
+Run the Launcher/build-script update, then **Apply CoCo-Pi Fixes**. Old managed
+DWX disks are backed up; DriveWire settings and personal media are retained.
+Remount the new disk and reload DWX. No reboot or reflash is needed.
+[DWX setup and DOS-ROM requirements](DWX.md) · [Changes and fixes](CHANGELOG.md).
 
 ## NitrOS-9 EOU
 

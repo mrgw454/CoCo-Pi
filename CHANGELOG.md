@@ -1,5 +1,20 @@
 # CoCo-Pi updates
 
+## 2026-12-22 — DWX reliability update (2026122201)
+
+- Fixes intermittent DWX BASIC/binary program-launch errors and improves
+  CoCoIO binary loading and selection after sorting.
+- Adds numbered fix `fix-20261222-01` to install the updated browser disk with
+  all six transports and the CoCoIO diagnostic. Optional DOS-ROM installers
+  are excluded; CoCoIO BASIC loading needs a separate compatible DOS-ROM.
+- Retains DriveWire configuration and personal media; backs up replaced DWX
+  disks under `~/update/dwx-before-20261222/`.
+- Avoids rerunning the completed legacy utility installer when checking fixes.
+
+Update Launcher/build scripts, then run **Apply CoCo-Pi Fixes**. Save CoCo work,
+remount the updated disk or restart pyDriveWire, and reload DWX. No reboot,
+reflash or replacement RC6 SD image is required. [DWX user guide](DWX.md).
+
 ## December 18, 2026 — DWX, COCOID & MemTest utilities (2026121802)
 
 Adds numbered fix `fix-20261218-01` (`scripts/cocopi-fixes/install-coco-utils.sh`)
