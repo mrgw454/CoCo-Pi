@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "sequence": 2026122203,
-  "name": "CoCo-Pi updater compatibility and cancellation repair (2026-12-22)",
-  "launcher_revision": "f3919eaeada7075deceb594d689815319439b980",
+  "sequence": 2026122204,
+  "name": "CoCo-Pi DWX CoCoIO compatibility update (2026-12-22)",
+  "launcher_revision": "ab9d8b0ab3878de7d35ee0fdc5ed9b060d8bc783",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "e8afc48eb6a54919a1892bdaaec9df8a3d0bb73f8342910bfadb4732c909eb0b",
-    "source.tar.gz": "03d6a728d864a8945496439b266ed1a4bbf190cb9bc35966133c177400713a22"
+    "scripts.tar.gz": "83367e0f75ff7d2784cc221e9428383ed18907786cc93d00d34da865b6b3dae9",
+    "source.tar.gz": "5ad93204ee407267ae0aa653b1fed0fb5da1823766956b8e605a9feb660969f2"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122203/e8afc48eb6a54919a1892bdaaec9df8a3d0bb73f8342910bfadb4732c909eb0b/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122203/03d6a728d864a8945496439b266ed1a4bbf190cb9bc35966133c177400713a22/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122204/83367e0f75ff7d2784cc221e9428383ed18907786cc93d00d34da865b6b3dae9/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122204/5ad93204ee407267ae0aa653b1fed0fb5da1823766956b8e605a9feb660969f2/source.tar.gz"
   },
   "changes": [
-    "Recognize installed FujiDOS 1.3 without rebuilding the already prepared FujiNet backend.",
-    "Avoid probing older fixes that do not support check mode; keep completed fixes and user settings.",
-    "Handle Ctrl+C cleanly and retain the prepared ugBASIC 1.18.2 compilers, sources, and previous updates. No reboot or reflash required."
+    "Improve CoCoIO DHCP and binary program loading across older and boot-ROM-equipped cartridges.",
+    "Add configurable DHCP-first static fallback and repair the CoCoIO diagnostic menu launch.",
+    "Retain server settings, machine-local network defaults, disk backups, compiler packages and earlier fixes. No SD-card reflash required."
   ],
   "fixes": [
     {
@@ -126,6 +126,12 @@
       "description": "Install ugBASIC 1.18.2 stable/beta CoCo and Dragon ARM64 compilers; retain rollback copies. No reboot or reflash required.",
       "script": "scripts/cocopi-fixes/update-ugbasic.sh",
       "sha256": "7949a0998ba59427fe6cb1d5367cc3d874500c6a206f3c9df653bbf52760c168"
+    },
+    {
+      "id": "fix-20261222-03",
+      "description": "Repair CoCoIO DHCP and binary receives on older/newer carts; add configurable static fallback and diagnostic menu repair. Retain disk backups and server settings.",
+      "script": "scripts/cocopi-fixes/update-dwx-network.sh",
+      "sha256": "f85d651ddd4760965dda716e5e23f7792dcf74643d4c8ee9e49b000ee604e99d"
     }
   ]
 }

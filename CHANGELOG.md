@@ -1,5 +1,21 @@
 # CoCo-Pi updates
 
+## 2026-12-22 — DWX CoCoIO compatibility (2026122204)
+
+- Adds fix `fix-20261222-03` for DHCP and binary-program receive compatibility
+  with older and boot-ROM-equipped CoCoIO cartridges.
+- Adds DHCP-first static fallback when a static address has been configured;
+  public downloads leave that address unset. Machine-local defaults survive
+  later managed-media refreshes.
+- Repairs option7 diagnostic startup. BIN loading can use SDC-DOS; BASIC files
+  over Ethernet still need a separate CoCoIO-aware DOS-ROM.
+- Retains server/serial settings, other disks, rollback copies, compiler
+  packages and all earlier numbered fixes. The RC6 image stays unchanged.
+
+Update Launcher/build scripts, then **Apply CoCo-Pi Fixes**. Save CoCo work,
+remount the updated browser disk or restart pyDriveWire, then reload DWX.
+No SD-card reflash is required. [DWX setup](DWX.md).
+
 ## 2026-12-22 — Updater compatibility and cancellation (2026122203)
 
 - Recognizes FujiDOS 1.3 with the prepared FujiNet backend, avoiding a needless

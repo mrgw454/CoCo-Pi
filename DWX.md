@@ -63,6 +63,25 @@ Host folders can have long names; files inside a DECB disk still use its 8.3
 filenames. Selecting a different host disk changes the server's Drive 0 media.
 Save any work using that drive first.
 
+
+### CoCoIO network setup
+
+DWX tries DHCP first. Press **S** at startup for setup, then **5** to enter an
+available static IP, mask and gateway as fallback if DHCP fails. Public builds
+leave the static IP unset; without a configured fallback, DHCP failure returns
+to setup. Press **2** to disable DHCP and use static addressing directly.
+Settings edited on this screen last until DWX is reloaded.
+
+Both PROMless and boot-ROM-equipped CoCoIO cartridges use the same browser.
+The network boot ROM does not need to run first. Option **7** runs the DHCP
+diagnostic. A BIN launch can work from SDC-DOS; BASIC files still require the
+separate CoCoIO-aware DOS described below.
+
+Use one stock DWX CoCoIO client at a time: copies share a software MAC and one
+pyDriveWire TCP listener serves one accepted client. After powering off/resetting
+a CoCo, an old TCP session may remain. Save work on other connected machines
+before restarting pyDriveWire to clear a connection that blocks a new client.
+
 ## CoCoIO and the DOS-ROM
 
 For CoCoIO, check the server address and port on its setup screen. The usual
