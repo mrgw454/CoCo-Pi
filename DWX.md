@@ -106,3 +106,15 @@ requirement for `.BAS` files. Report the exact filename, transport, CoCo model,
 active DOS-ROM and error if the problem continues.
 
 For host-side disk inspection or file copying, use [DiskShed](https://coco-pi.net/docs/coco-pi/diskshed).
+
+## Program loading update
+
+The current DWX update corrects CoCo 3 program loading and filename handling.
+Reload DWX after updating its disk image. Existing network settings are retained.
+
+Programs loaded over CoCoIO still use the active DOS for their later disk
+operations. If you used `DRIVE 0,#0` only to load DWX from a serial server,
+load the driver with `LOADM "DWXIO.BIN"`, select the required local SD disk
+with `DRIVE 0,"/path/disk.dsk"`, then use `EXEC 10336`. This starts the driver
+at its current `$2860` entry and leaves native disk reads on the selected SD
+image. Normal DWX loading directly from SD needs no serial-to-SD change.

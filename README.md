@@ -1,3 +1,5 @@
+**Current existing-card update: 2026122301.** Includes the corrected DWX browser. Update Launcher/build scripts, then apply CoCo-Pi fixes.
+
 # CoCo-Pi
 
 **CoCo 3 FUZIX:** separate IDE and DriveWire systems, DECB utilities, BASIC and text games. [Start, disk/time/Telnet commands and shutdown](FUZIX.md).

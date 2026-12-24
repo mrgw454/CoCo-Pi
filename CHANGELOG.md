@@ -1,3 +1,7 @@
+# December 23, 2026 — DWX update
+
+Update 2026122301 corrects DWX program loading and filename handling on CoCo 3. Existing settings and earlier updates are retained; no reflash is needed.
+
 # CoCo-Pi updates
 
 ## 2026-12-22 — DWX CoCoIO compatibility (2026122204)

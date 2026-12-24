@@ -1,22 +1,21 @@
 {
   "schema": 1,
-  "sequence": 2026122204,
-  "name": "CoCo-Pi DWX CoCoIO compatibility update (2026-12-22)",
-  "launcher_revision": "ab9d8b0ab3878de7d35ee0fdc5ed9b060d8bc783",
+  "sequence": 2026122301,
+  "name": "CoCo-Pi DWX program loading update (2026-12-23)",
+  "launcher_revision": "68dfb3f46eb6198395f48567149e0b2803e99763",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "83367e0f75ff7d2784cc221e9428383ed18907786cc93d00d34da865b6b3dae9",
-    "source.tar.gz": "5ad93204ee407267ae0aa653b1fed0fb5da1823766956b8e605a9feb660969f2"
+    "scripts.tar.gz": "537bc8adb91c665ae443ee1f83089e7c2920398dd7c1bd0ec6e38981f86ab727",
+    "source.tar.gz": "f44b61502fe1768d1d1c080b4d9e25f099fcf5836b213dec767f9af0c85d195e"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122204/83367e0f75ff7d2784cc221e9428383ed18907786cc93d00d34da865b6b3dae9/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122204/5ad93204ee407267ae0aa653b1fed0fb5da1823766956b8e605a9feb660969f2/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122301/537bc8adb91c665ae443ee1f83089e7c2920398dd7c1bd0ec6e38981f86ab727/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122301/f44b61502fe1768d1d1c080b4d9e25f099fcf5836b213dec767f9af0c85d195e/source.tar.gz"
   },
   "changes": [
-    "Improve CoCoIO DHCP and binary program loading across older and boot-ROM-equipped cartridges.",
-    "Add configurable DHCP-first static fallback and repair the CoCoIO diagnostic menu launch.",
-    "Retain server settings, machine-local network defaults, disk backups, compiler packages and earlier fixes. No SD-card reflash required."
+    "Updates DWX to correct CoCo 3 program loading and filename handling.",
+    "Retains network settings and earlier updates; no reflash required."
   ],
   "fixes": [
     {
@@ -132,6 +131,12 @@
       "description": "Repair CoCoIO DHCP and binary receives on older/newer carts; add configurable static fallback and diagnostic menu repair. Retain disk backups and server settings.",
       "script": "scripts/cocopi-fixes/update-dwx-network.sh",
       "sha256": "f85d651ddd4760965dda716e5e23f7792dcf74643d4c8ee9e49b000ee604e99d"
+    },
+    {
+      "id": "fix-20261223-01",
+      "description": "Update DWX to correct CoCo 3 program loading and filename handling; retain previous disks and network settings.",
+      "script": "scripts/cocopi-fixes/update-dwx-memory.sh",
+      "sha256": "7015d10e9d96b03158450e61269bc79160d64570c234f97bd45cb96fa24cbe3e"
     }
   ]
 }
