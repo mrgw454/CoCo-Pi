@@ -1,1 +1,1 @@
-CoCo-Pi DWX program loading update (2026-12-23)
+CoCo-Pi pyDriveWire SSH paramiko update (2026-12-26)

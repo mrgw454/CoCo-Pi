@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "sequence": 2026122301,
-  "name": "CoCo-Pi DWX program loading update (2026-12-23)",
-  "launcher_revision": "68dfb3f46eb6198395f48567149e0b2803e99763",
+  "sequence": 2026122601,
+  "name": "CoCo-Pi pyDriveWire SSH paramiko update (2026-12-26)",
+  "launcher_revision": "b869a9aafed69149d642292bc05a23f8004987b4",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "537bc8adb91c665ae443ee1f83089e7c2920398dd7c1bd0ec6e38981f86ab727",
-    "source.tar.gz": "f44b61502fe1768d1d1c080b4d9e25f099fcf5836b213dec767f9af0c85d195e"
+    "scripts.tar.gz": "9683edcd215487fa6bc5c534a214cc378d5c675270b21dce9a0098ff30797ee2",
+    "source.tar.gz": "fa1edf40b0378146ad187ce95ea7367430c503b70ba29abec61366efe1fc9d69"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122301/537bc8adb91c665ae443ee1f83089e7c2920398dd7c1bd0ec6e38981f86ab727/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122301/f44b61502fe1768d1d1c080b4d9e25f099fcf5836b213dec767f9af0c85d195e/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122601/9683edcd215487fa6bc5c534a214cc378d5c675270b21dce9a0098ff30797ee2/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122601/fa1edf40b0378146ad187ce95ea7367430c503b70ba29abec61366efe1fc9d69/source.tar.gz"
   },
   "changes": [
-    "Updates DWX to correct CoCo 3 program loading and filename handling.",
-    "Retains network settings and earlier updates; no reflash required."
+    "Install paramiko in pyenv Python 3.11.2 for pyDriveWire SSH support (fix-20261226-01).",
+    "Include paramiko in make-pyDriveWire-python3.sh for fresh pyDriveWire builds."
   ],
   "fixes": [
     {
@@ -137,6 +137,12 @@
       "description": "Update DWX to correct CoCo 3 program loading and filename handling; retain previous disks and network settings.",
       "script": "scripts/cocopi-fixes/update-dwx-memory.sh",
       "sha256": "7015d10e9d96b03158450e61269bc79160d64570c234f97bd45cb96fa24cbe3e"
+    },
+    {
+      "id": "fix-20261226-01",
+      "description": "Install paramiko in pyenv Python 3.11.2 for pyDriveWire SSH support. No reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/fix-pydrivewire-paramiko.sh",
+      "sha256": "45f5226b167751d09d8f81c52f884bf4da6ef10bf6c5712ee9a13e5ce39fe6bf"
     }
   ]
 }
