@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "sequence": 2026122701,
+  "sequence": 2026122702,
   "name": "CoCo-Pi CoCoIO XRoar-AI and DWX update (2026-12-27)",
   "launcher_revision": "890774eb96511be44fd2695e073bbc3175e41d23",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "f9753551bc10c20d9d8371a1a4ce8a4d457587de6aced63635a1e6127e773b5a",
-    "source.tar.gz": "cac2319cbe648c965015fbc984e9563b8c9a8bc0f3879505bc6e7c8d9c41b939"
+    "scripts.tar.gz": "1d3417c259047d95a064737639e2d0d08f7edf382bf44fb9a49d8b1181c852e0",
+    "source.tar.gz": "0c01c94b1fc0d450cf7bbafcdc6baf6a3c77f66f85003cd8fef6a9da81b54bf5"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122701/f9753551bc10c20d9d8371a1a4ce8a4d457587de6aced63635a1e6127e773b5a/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122701/cac2319cbe648c965015fbc984e9563b8c9a8bc0f3879505bc6e7c8d9c41b939/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122702/1d3417c259047d95a064737639e2d0d08f7edf382bf44fb9a49d8b1181c852e0/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122702/0c01c94b1fc0d450cf7bbafcdc6baf6a3c77f66f85003cd8fef6a9da81b54bf5/source.tar.gz"
   },
   "changes": [
     "Update XRoar-AI to dd8bde4d (1.14.0) with CoCoIO / Wiznet W5100S cartridge emulation and MPI compatibility.",
@@ -148,7 +148,7 @@
       "id": "fix-20261227-01",
       "description": "Update XRoar-AI to dd8bde4d (1.14.0) with CoCoIO / Wiznet W5100S cartridge emulation and MPI compatibility. No reboot or reflash required.",
       "script": "scripts/cocopi-fixes/update-xroar-ai.sh",
-      "sha256": "94ec457a84a30fef245a366788bb17d2fc466b534c18e4c334dc6de45e80f6ca"
+      "sha256": "aadf298f211a42bb7ff31c44bbca79cdbbaca0a81fbf6cee53d1d3949fa9f79d"
     },
     {
       "id": "fix-20261227-02",
