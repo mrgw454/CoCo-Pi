@@ -1,22 +1,21 @@
 {
   "schema": 1,
-  "sequence": 2026122705,
-  "name": "CoCo-Pi CoCoSDC / SDC-2 XRoar-AI update (2026-12-27)",
-  "launcher_revision": "3c1c54094adc9d4f171a4e9679604dfccd061b60",
+  "sequence": 2026122706,
+  "name": "CoCo-Pi CoCoSDC / SDC-2 XRoar-AI + SDC-DOS update (2026-12-27)",
+  "launcher_revision": "b904d3c2b84c5513d02309d5cd1434ee830d321f",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "e6799ac179215f014f27665295d5fe48f79f95f9a0eb267d8cbe886f06f0ac3c",
-    "source.tar.gz": "b8d741406934c1a87cc94d9b0ea591201c2836a8460f5b01fb6d908e87a0e0ce"
+    "scripts.tar.gz": "6b3620b4dbcd85b96508a867476101ce095cb6cec4f95c9956378bd371964d71",
+    "source.tar.gz": "9f31dc7ae7113aa6c03cf6155dc45b4abe2c90c1dc64c7aef7a9b70ee787df5a"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122705/e6799ac179215f014f27665295d5fe48f79f95f9a0eb267d8cbe886f06f0ac3c/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122705/b8d741406934c1a87cc94d9b0ea591201c2836a8460f5b01fb6d908e87a0e0ce/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122706/6b3620b4dbcd85b96508a867476101ce095cb6cec4f95c9956378bd371964d71/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122706/9f31dc7ae7113aa6c03cf6155dc45b4abe2c90c1dc64c7aef7a9b70ee787df5a/source.tar.gz"
   },
   "changes": [
-    "Update XRoar-AI to a57aee95 (1.14.0) with CoCoSDC / SDC-2 cartridge emulation, persistent flash banks, streaming, and MPI compatibility.",
-    "Add stock CoCo 2 and CoCo 3 CoCoSDC / SDC-2 and CoCoSDC + CoCoIO (MPI) profiles strictly under XRoar (AI-enabled).",
-    "Update CoCo-Pi updater so fix-20261227-03 supersedes fix-20261227-01 when applying fixes."
+    "Bind sdcdos.rom for stock XRoar-AI CoCoSDC / SDC-2 Launcher profiles across Linux, Windows, and ARM64.",
+    "Add fix-20261227-04 to install verified SDC-DOS 1.75 (sdcdos.rom) and update stock ROM download settings."
   ],
   "fixes": [
     {
@@ -162,6 +161,12 @@
       "description": "Update XRoar-AI to a57aee95 (1.14.0) with CoCoSDC / SDC-2 cartridge emulation, persistent flash, and MPI compatibility. No reboot or reflash required.",
       "script": "scripts/cocopi-fixes/update-xroar-ai-cocosdc.sh",
       "sha256": "16d81393b5687ed7793b26c7e5559ca28cb2fff0f988781afe0d4f799d815e7a"
+    },
+    {
+      "id": "fix-20261227-04",
+      "description": "Install verified SDC-DOS 1.75 firmware (sdcdos.rom) for XRoar-AI CoCoSDC profiles and update stock ROM download settings; preserve custom ROMs. No reboot needed.",
+      "script": "scripts/cocopi-fixes/prepare-sdcdos-rom.sh",
+      "sha256": "465a4b5e38578b61ec97e1b08456d3d35f980ca86097128a7b837d1d1a9b1324"
     }
   ]
 }

@@ -1,6 +1,6 @@
-# December 27, 2026 — CoCoSDC / SDC-2 XRoar-AI update (2026122705)
+# December 27, 2026 — CoCoSDC / SDC-2 XRoar-AI + SDC-DOS update (2026122706)
 
-Update **2026122705** (with `2026122704` package updates) updates **XRoar-AI** to `a57aee95` (`1.14.0`) with CoCoSDC / SDC-2 (`V0215`) cartridge emulation, persistent SST39SF010A flash banks (`cocosdc-flash-reset` to revert), streaming, FDC mode, and CoCoIO MPI coexistence (`fix-20261227-03`, superseding `fix-20261227-01`), and adds stock CoCo 2 and CoCo 3 **CoCoSDC / SDC-2** and **CoCoSDC + CoCoIO (MPI)** profiles under **XRoar (AI-enabled)** (leaving regular `xroar` `1.12.1` menus untouched). Existing settings, disks, and earlier fixes are retained; no reflash is needed.
+Update **2026122706** updates **XRoar-AI** to `a57aee95` (`1.14.0`) with CoCoSDC / SDC-2 (`V0215`) cartridge emulation, persistent SST39SF010A flash banks (`cocosdc-flash-reset` to revert), streaming, FDC mode, and CoCoIO MPI coexistence (`fix-20261227-03`, superseding `fix-20261227-01`), installs verified **SDC-DOS 1.75 (`sdcdos.rom`)** and updates stock optional ROM download settings (`fix-20261227-04`), and binds `sdcdos.rom` in the stock CoCo 2 and CoCo 3 **CoCoSDC / SDC-2** and **CoCoSDC + CoCoIO (MPI)** profiles under **XRoar (AI-enabled)** (leaving regular `xroar` `1.12.1` menus untouched). Existing settings, disks, and earlier fixes are retained; no reflash is needed.
 
 # December 27, 2026 — CoCoIO XRoar-AI, FujiDOS CoCoIO, and DWX update
 

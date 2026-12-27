@@ -1,1 +1,1 @@
-CoCo-Pi CoCoSDC / SDC-2 XRoar-AI update (2026-12-27)
+CoCo-Pi CoCoSDC / SDC-2 XRoar-AI + SDC-DOS update (2026-12-27)
