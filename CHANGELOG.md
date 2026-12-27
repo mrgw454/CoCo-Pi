@@ -1,3 +1,7 @@
+# December 27, 2026 — CoCoIO XRoar-AI and DWX update
+
+Update 2026122701 updates XRoar-AI to `dd8bde4d` (`1.14.0`) with CoCoIO / Wiznet W5100S cartridge emulation and Multi-Pak Interface coexistence (`fix-20261227-01`), adds CoCo 2/3 CoCoIO MPI profiles to the Launcher, and refreshes DWX (`7d34fa2`, `fix-20261227-02`) for CoCoIO Rev 1.3 and DHCP timeout fixes. Existing settings, disks, and earlier fixes are retained; no reflash is needed.
+
 # December 23, 2026 — DWX update
 
 Update 2026122301 corrects DWX program loading and filename handling on CoCo 3. Existing settings and earlier updates are retained; no reflash is needed.

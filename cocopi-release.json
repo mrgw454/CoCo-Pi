@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "sequence": 2026122601,
-  "name": "CoCo-Pi pyDriveWire SSH paramiko update (2026-12-26)",
-  "launcher_revision": "b869a9aafed69149d642292bc05a23f8004987b4",
+  "sequence": 2026122701,
+  "name": "CoCo-Pi CoCoIO XRoar-AI and DWX update (2026-12-27)",
+  "launcher_revision": "890774eb96511be44fd2695e073bbc3175e41d23",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "9683edcd215487fa6bc5c534a214cc378d5c675270b21dce9a0098ff30797ee2",
-    "source.tar.gz": "fa1edf40b0378146ad187ce95ea7367430c503b70ba29abec61366efe1fc9d69"
+    "scripts.tar.gz": "f9753551bc10c20d9d8371a1a4ce8a4d457587de6aced63635a1e6127e773b5a",
+    "source.tar.gz": "cac2319cbe648c965015fbc984e9563b8c9a8bc0f3879505bc6e7c8d9c41b939"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122601/9683edcd215487fa6bc5c534a214cc378d5c675270b21dce9a0098ff30797ee2/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122601/fa1edf40b0378146ad187ce95ea7367430c503b70ba29abec61366efe1fc9d69/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122701/f9753551bc10c20d9d8371a1a4ce8a4d457587de6aced63635a1e6127e773b5a/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122701/cac2319cbe648c965015fbc984e9563b8c9a8bc0f3879505bc6e7c8d9c41b939/source.tar.gz"
   },
   "changes": [
-    "Install paramiko in pyenv Python 3.11.2 for pyDriveWire SSH support (fix-20261226-01).",
-    "Include paramiko in make-pyDriveWire-python3.sh for fresh pyDriveWire builds."
+    "Update XRoar-AI to dd8bde4d (1.14.0) with CoCoIO / Wiznet W5100S cartridge emulation and MPI compatibility.",
+    "Add CoCo 2 and CoCo 3 CoCoIO MPI profiles to CoCo-Pi Launcher and refresh DWX (7d34fa2) for CoCoIO Rev 1.3 and DHCP timeout fixes."
   ],
   "fixes": [
     {
@@ -143,6 +143,18 @@
       "description": "Install paramiko in pyenv Python 3.11.2 for pyDriveWire SSH support. No reboot or reflash required.",
       "script": "scripts/cocopi-fixes/fix-pydrivewire-paramiko.sh",
       "sha256": "45f5226b167751d09d8f81c52f884bf4da6ef10bf6c5712ee9a13e5ce39fe6bf"
+    },
+    {
+      "id": "fix-20261227-01",
+      "description": "Update XRoar-AI to dd8bde4d (1.14.0) with CoCoIO / Wiznet W5100S cartridge emulation and MPI compatibility. No reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/update-xroar-ai.sh",
+      "sha256": "94ec457a84a30fef245a366788bb17d2fc466b534c18e4c334dc6de45e80f6ca"
+    },
+    {
+      "id": "fix-20261227-02",
+      "description": "Refresh DWX browser disk to 7d34fa2 with CoCoIO Rev 1.3 and DHCP timeout fixes; preserve existing settings. No reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/update-dwx-cocoio.sh",
+      "sha256": "229d54356456917d55d4a3cb18d4a4d6624057a88a824b0b55a7a72fe2fa8db2"
     }
   ]
 }
