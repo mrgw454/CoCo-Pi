@@ -191,6 +191,11 @@ def fix_is_current(home, fix, release):
 
     if probe(fix):
         return True
+    if fix['id'] == 'fix-20261227-01':
+        # Dec 27 dd8bde4d XRoar-AI package is superseded in-place by a57aee95.
+        newer = next((item for item in release.get('fixes', [])
+                      if item['id'] == 'fix-20261227-03'), None)
+        return newer is not None and probe(newer)
     if fix['id'] != 'fix-20261201-01':
         return False
     # December 1 pins the original FujiDOS ROM. December 17 legitimately

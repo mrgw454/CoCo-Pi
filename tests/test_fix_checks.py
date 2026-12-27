@@ -41,5 +41,42 @@ class LegacyFixChecks(unittest.TestCase):
             events = [json.loads(s) for s in (home / "update/cocopi-updates.jsonl").read_text().splitlines()]
             self.assertEqual(len(events), 1)
 
+    def test_superseded_xroar_ai_fix_accepts_newer_package(self):
+        with tempfile.TemporaryDirectory() as temp:
+            home = Path(temp)
+            fixes_dir = home / "scripts/cocopi-fixes"
+            fixes_dir.mkdir(parents=True)
+            old_script = fixes_dir / "update-xroar-ai.sh"
+            new_script = fixes_dir / "update-xroar-ai-cocosdc.sh"
+            old_script.write_text('#!/bin/bash\nif [[ ${1:-} == --check ]]; then exit 1; fi\nexit 0\n')
+            new_script.write_text('#!/bin/bash\nif [[ ${1:-} == --check ]]; then exit 0; fi\nexit 0\n')
+            release = {
+                "sequence": 2026122705,
+                "name": "fixture",
+                "payloads": {},
+                "fixes": [
+                    {
+                        "id": "fix-20261227-01",
+                        "script": str(old_script.relative_to(home)),
+                        "description": "old xroar-ai fixture",
+                        "sha256": hashlib.sha256(old_script.read_bytes()).hexdigest(),
+                    },
+                    {
+                        "id": "fix-20261227-03",
+                        "script": str(new_script.relative_to(home)),
+                        "description": "new xroar-ai fixture",
+                        "sha256": hashlib.sha256(new_script.read_bytes()).hexdigest(),
+                    },
+                ],
+            }
+            (home / "update").mkdir(parents=True)
+            (home / "update/cocopi-fixes.txt").write_text("fix-20261227-01\n")
+            with patch.dict(os.environ, HOME=str(home)):
+                u.apply_fixes(home, release)
+            self.assertEqual(
+                (home / "update/cocopi-fixes.txt").read_text().splitlines(),
+                ["fix-20261227-01", "fix-20261227-03"],
+            )
+
 
 if __name__ == "__main__": unittest.main()
