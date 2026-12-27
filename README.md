@@ -1,4 +1,4 @@
-**Current existing-card update: 2026122301.** Includes the corrected DWX browser. Update Launcher/build scripts, then apply CoCo-Pi fixes.
+**Current existing-card update: 2026122703.** Updates XRoar-AI (`1.14.0`, `dd8bde4d`) with CoCoIO / Wiznet W5100S cartridge emulation and MPI coexistence, adds CoCoIO and FujiDOS CoCoIO MPI profiles under **XRoar (AI-enabled)**, and refreshes DWX (`7d34fa2`). Update Launcher/build scripts, then apply CoCo-Pi fixes.
 
 # CoCo-Pi
 
@@ -40,13 +40,7 @@ automatically rebuild installed compilers; see [CHANGELOG.md](CHANGELOG.md).
 Raspberry Pi OS updates remain separate: `sudo apt update` and
 `sudo apt full-upgrade`. Save work and reboot when an OS update requires it.
 
-**Current SD-distro update: 2026122203.** Corrects completion checks for installed
-FujiDOS 1.3 and handles Ctrl+C cleanly. It retains ugBASIC 1.18.2 stable and
-beta ARM64 compilers for CoCo, CoCo 3, Dragon 32 and Dragon 64. Update Launcher
-and build scripts, then **Apply CoCo-Pi Fixes**. Prepared binaries and matching
-source snapshots are included, with rollback copies of replaced compilers.
-Existing BASIC projects and other tools are retained. No local compiler rebuild,
-reboot, reflash or new RC6 SD image is required.
+**Current SD-distro update: 2026122703.** Updates XRoar-AI (`dd8bde4d`) with CoCoIO / Wiznet W5100S emulation (`fix-20261227-01`), adds CoCo 2 & CoCo 3 CoCoIO MPI and FujiDOS CoCoIO profiles under **XRoar (AI-enabled)** (leaving regular XRoar untouched), and refreshes DWX (`7d34fa2`, `fix-20261227-02`) for CoCoIO Rev 1.3 and DHCP timeout fixes. Earlier updates (`paramiko`, `ugBASIC 1.18.2`, FujiDOS 1.3) and existing projects/settings are retained with no reflash required.
 [Changes and fixes](CHANGELOG.md) · [Downloads and checksums](https://coco-pi.net/docs/coco-pi/downloads).
 
 ## NitrOS-9 EOU

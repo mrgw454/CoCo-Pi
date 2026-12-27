@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "sequence": 2026122702,
-  "name": "CoCo-Pi CoCoIO XRoar-AI and DWX update (2026-12-27)",
-  "launcher_revision": "890774eb96511be44fd2695e073bbc3175e41d23",
+  "sequence": 2026122703,
+  "name": "CoCo-Pi CoCoIO XRoar-AI, FujiDOS CoCoIO, and DWX update (2026-12-27)",
+  "launcher_revision": "fcbea0a56d17b7ea171036c43b225382454a5b52",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "1d3417c259047d95a064737639e2d0d08f7edf382bf44fb9a49d8b1181c852e0",
-    "source.tar.gz": "0c01c94b1fc0d450cf7bbafcdc6baf6a3c77f66f85003cd8fef6a9da81b54bf5"
+    "scripts.tar.gz": "24c428e00045eda301f3d66b3e115fcefc5fc5eb1999d529ed2da9cca646face",
+    "source.tar.gz": "b6472b54664ebc1ce9e08f849881ed9bc5accbacbcf22fcd8ab9707abd00853d"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122702/1d3417c259047d95a064737639e2d0d08f7edf382bf44fb9a49d8b1181c852e0/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122702/0c01c94b1fc0d450cf7bbafcdc6baf6a3c77f66f85003cd8fef6a9da81b54bf5/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122703/24c428e00045eda301f3d66b3e115fcefc5fc5eb1999d529ed2da9cca646face/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122703/b6472b54664ebc1ce9e08f849881ed9bc5accbacbcf22fcd8ab9707abd00853d/source.tar.gz"
   },
   "changes": [
     "Update XRoar-AI to dd8bde4d (1.14.0) with CoCoIO / Wiznet W5100S cartridge emulation and MPI compatibility.",
-    "Add CoCo 2 and CoCo 3 CoCoIO MPI profiles to CoCo-Pi Launcher and refresh DWX (7d34fa2) for CoCoIO Rev 1.3 and DHCP timeout fixes."
+    "Add CoCo 2 and CoCo 3 DECB + CoCoIO (MPI) and FujiDOS + CoCoIO (FujiNet-PC, MPI) profiles under XRoar (AI-enabled), and refresh DWX (7d34fa2) for CoCoIO Rev 1.3 and DHCP timeout fixes."
   ],
   "fixes": [
     {
