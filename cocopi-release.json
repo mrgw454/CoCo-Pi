@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "sequence": 2026122706,
-  "name": "CoCo-Pi CoCoSDC / SDC-2 XRoar-AI + SDC-DOS update (2026-12-27)",
+  "sequence": 2026122707,
+  "name": "CoCo-Pi XRoar-AI SDCX 1.35 fix (2026-12-27)",
   "launcher_revision": "b904d3c2b84c5513d02309d5cd1434ee830d321f",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "6b3620b4dbcd85b96508a867476101ce095cb6cec4f95c9956378bd371964d71",
-    "source.tar.gz": "9f31dc7ae7113aa6c03cf6155dc45b4abe2c90c1dc64c7aef7a9b70ee787df5a"
+    "scripts.tar.gz": "3e007be92f43d14e1b22bbeead9d9b6a7a765df3e3e83632678415300fb74d76",
+    "source.tar.gz": "995e2ff4e2af96db3eed5cdb02197d67ffbd854dda5a73cf9a9a4935d9ea802e"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122706/6b3620b4dbcd85b96508a867476101ce095cb6cec4f95c9956378bd371964d71/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122706/9f31dc7ae7113aa6c03cf6155dc45b4abe2c90c1dc64c7aef7a9b70ee787df5a/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122707/3e007be92f43d14e1b22bbeead9d9b6a7a765df3e3e83632678415300fb74d76/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122707/995e2ff4e2af96db3eed5cdb02197d67ffbd854dda5a73cf9a9a4935d9ea802e/source.tar.gz"
   },
   "changes": [
-    "Bind sdcdos.rom for stock XRoar-AI CoCoSDC / SDC-2 Launcher profiles across Linux, Windows, and ARM64.",
-    "Add fix-20261227-04 to install verified SDC-DOS 1.75 (sdcdos.rom) and update stock ROM download settings."
+    "Update XRoar-AI to 5f7eede5 (fix-20261227-05) to fix SDCX 1.35 raw 11-byte FAT 8.3 disk lookups on CoCoSDC / SDC-2.",
+    "Retain sdcdos.rom bank 0 binding, SDC-2 V0215 LFN/ROM launching, CoCoIO MPI coexistence, and stock flash defaults."
   ],
   "fixes": [
     {
@@ -167,6 +167,12 @@
       "description": "Install verified SDC-DOS 1.75 firmware (sdcdos.rom) for XRoar-AI CoCoSDC profiles and update stock ROM download settings; preserve custom ROMs. No reboot needed.",
       "script": "scripts/cocopi-fixes/prepare-sdcdos-rom.sh",
       "sha256": "465a4b5e38578b61ec97e1b08456d3d35f980ca86097128a7b837d1d1a9b1324"
+    },
+    {
+      "id": "fix-20261227-05",
+      "description": "Update XRoar-AI to 5f7eede5 (1.14.0) to fix SDCX 1.35 raw 8.3 disk lookups on CoCoSDC / SDC-2 emulation. No reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/update-xroar-ai-sdcx83.sh",
+      "sha256": "a68122d46226aa8d3b46e0fa1510c26637f632d118917c25acbf56a1ac3234e1"
     }
   ]
 }

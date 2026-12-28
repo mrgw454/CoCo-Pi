@@ -191,10 +191,10 @@ def fix_is_current(home, fix, release):
 
     if probe(fix):
         return True
-    if fix['id'] == 'fix-20261227-01':
-        # Dec 27 dd8bde4d XRoar-AI package is superseded in-place by a57aee95.
+    if fix['id'] in ('fix-20261227-01', 'fix-20261227-03'):
+        # Earlier Dec 27 XRoar-AI packages are superseded in-place by 5f7eede5.
         newer = next((item for item in release.get('fixes', [])
-                      if item['id'] == 'fix-20261227-03'), None)
+                      if item['id'] == 'fix-20261227-05'), None)
         return newer is not None and probe(newer)
     if fix['id'] != 'fix-20261201-01':
         return False

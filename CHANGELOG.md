@@ -1,3 +1,7 @@
+# December 27, 2026 — XRoar-AI SDCX 1.35 fix (2026122707)
+
+Update **2026122707** updates **XRoar-AI** to `5f7eede5` (`1.14.0`, `fix-20261227-05`, superseding `fix-20261227-01` and `fix-20261227-03`) to fix `SDCX 1.35` raw 11-byte FAT 8.3 host lookups that caused `INVALID DISK` when highlighting `.DSK` images in `CoCoSDC / SDC-2` emulation, while retaining `SDC-2` (`V0215`) LFN/`LAUNCHROM` support, `sdcdos.rom` Bank `@0` binding (`fix-20261227-04`), CoCoIO MPI coexistence, and stock flash defaults. Existing settings, disks, and earlier fixes are retained; no reflash is needed.
+
 # December 27, 2026 — CoCoSDC / SDC-2 XRoar-AI + SDC-DOS update (2026122706)
 
 Update **2026122706** updates **XRoar-AI** to `a57aee95` (`1.14.0`) with CoCoSDC / SDC-2 (`V0215`) cartridge emulation, persistent SST39SF010A flash banks (`cocosdc-flash-reset` to revert), streaming, FDC mode, and CoCoIO MPI coexistence (`fix-20261227-03`, superseding `fix-20261227-01`), installs verified **SDC-DOS 1.75 (`sdcdos.rom`)** and updates stock optional ROM download settings (`fix-20261227-04`), and binds `sdcdos.rom` in the stock CoCo 2 and CoCo 3 **CoCoSDC / SDC-2** and **CoCoSDC + CoCoIO (MPI)** profiles under **XRoar (AI-enabled)** (leaving regular `xroar` `1.12.1` menus untouched). Existing settings, disks, and earlier fixes are retained; no reflash is needed.

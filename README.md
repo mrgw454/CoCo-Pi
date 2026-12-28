@@ -1,4 +1,4 @@
-**Current existing-card update: 2026122706.** Updates XRoar-AI (`1.14.0`, `a57aee95`) with CoCoSDC / SDC-2 cartridge emulation, persistent flash banks, streaming, and CoCoIO MPI coexistence, installs verified `sdcdos.rom`, and adds stock CoCoSDC / SDC-2 profiles under **XRoar (AI-enabled)**. Update Launcher/build scripts, then apply CoCo-Pi fixes.
+**Current existing-card update: 2026122707.** Updates XRoar-AI (`1.14.0`, `5f7eede5`) to fix SDCX 1.35 raw 11-byte 8.3 host SD lookups alongside CoCoSDC / SDC-2 (`V0215`) cartridge emulation, persistent flash banks, streaming, `sdcdos.rom`, and CoCoIO MPI coexistence under **XRoar (AI-enabled)**. Update Launcher/build scripts, then apply CoCo-Pi fixes.
 
 # CoCo-Pi
 
@@ -40,7 +40,7 @@ automatically rebuild installed compilers; see [CHANGELOG.md](CHANGELOG.md).
 Raspberry Pi OS updates remain separate: `sudo apt update` and
 `sudo apt full-upgrade`. Save work and reboot when an OS update requires it.
 
-**Current SD-distro update: 2026122706.** Updates XRoar-AI (`a57aee95`) with CoCoSDC / SDC-2 emulation, persistent flash banks, streaming, and CoCoIO MPI coexistence (`fix-20261227-03`, superseding `fix-20261227-01`), installs verified `sdcdos.rom` (`fix-20261227-04`), and binds `sdcdos.rom` in the stock CoCo 2 & CoCo 3 CoCoSDC / SDC-2 and CoCoSDC + CoCoIO (MPI) profiles strictly under **XRoar (AI-enabled)** (leaving regular XRoar untouched). Earlier updates (`dd8bde4d` CoCoIO, DWX `7d34fa2`, `paramiko`, `ugBASIC 1.18.2`, FujiDOS 1.3) and existing projects/settings are retained with no reflash required.
+**Current SD-distro update: 2026122707.** Updates XRoar-AI (`5f7eede5`, `fix-20261227-05`, superseding `fix-20261227-01` and `fix-20261227-03`) to fix SDCX 1.35 raw 11-byte FAT 8.3 disk lookups alongside CoCoSDC / SDC-2 emulation, persistent flash banks, streaming, CoCoIO MPI coexistence, verified `sdcdos.rom` (`fix-20261227-04`), and stock CoCoSDC / SDC-2 profiles strictly under **XRoar (AI-enabled)** (leaving regular XRoar untouched). Earlier updates (`dd8bde4d` CoCoIO, DWX `7d34fa2`, `paramiko`, `ugBASIC 1.18.2`, FujiDOS 1.3) and existing projects/settings are retained with no reflash required.
 [Changes and fixes](CHANGELOG.md) · [Downloads and checksums](https://coco-pi.net/docs/coco-pi/downloads).
 
 ## NitrOS-9 EOU
