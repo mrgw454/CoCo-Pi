@@ -1,1 +1,1 @@
-CoCo-Pi XRoar-AI SDCX 1.35 fix (2026-12-27)
+CoCo-Pi XRoar-AI CoCoIO W5100S parity fix (2026-12-30)

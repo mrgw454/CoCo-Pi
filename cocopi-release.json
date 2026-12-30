@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "sequence": 2026122707,
-  "name": "CoCo-Pi XRoar-AI SDCX 1.35 fix (2026-12-27)",
+  "sequence": 2026123001,
+  "name": "CoCo-Pi XRoar-AI CoCoIO W5100S parity fix (2026-12-30)",
   "launcher_revision": "b904d3c2b84c5513d02309d5cd1434ee830d321f",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "3e007be92f43d14e1b22bbeead9d9b6a7a765df3e3e83632678415300fb74d76",
-    "source.tar.gz": "995e2ff4e2af96db3eed5cdb02197d67ffbd854dda5a73cf9a9a4935d9ea802e"
+    "scripts.tar.gz": "7e8d969f8faa2ef95fc670638e73fe3839ce760435f8e697888f774d6737ed2a",
+    "source.tar.gz": "951ca977ed7eb47a1baef6048ce5f39501e28581cbf72ece8d238de98d10b2db"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122707/3e007be92f43d14e1b22bbeead9d9b6a7a765df3e3e83632678415300fb74d76/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026122707/995e2ff4e2af96db3eed5cdb02197d67ffbd854dda5a73cf9a9a4935d9ea802e/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026123001/7e8d969f8faa2ef95fc670638e73fe3839ce760435f8e697888f774d6737ed2a/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026123001/951ca977ed7eb47a1baef6048ce5f39501e28581cbf72ece8d238de98d10b2db/source.tar.gz"
   },
   "changes": [
-    "Update XRoar-AI to 5f7eede5 (fix-20261227-05) to fix SDCX 1.35 raw 11-byte FAT 8.3 disk lookups on CoCoSDC / SDC-2.",
-    "Retain sdcdos.rom bank 0 binding, SDC-2 V0215 LFN/ROM launching, CoCoIO MPI coexistence, and stock flash defaults."
+    "Update XRoar-AI to 237f509e (fix-20261230-01) to match real CoCoIO W5100S CLOSE (no-FIN) and soft-reset register persistence.",
+    "Retain CoCoSDC / SDC-2 (SDCX 1.35 / SDCX2), sdcdos.rom bank 0 binding, CoCoIO MPI coexistence, and stock flash defaults."
   ],
   "fixes": [
     {
@@ -173,6 +173,12 @@
       "description": "Update XRoar-AI to 5f7eede5 (1.14.0) to fix SDCX 1.35 raw 8.3 disk lookups on CoCoSDC / SDC-2 emulation. No reboot or reflash required.",
       "script": "scripts/cocopi-fixes/update-xroar-ai-sdcx83.sh",
       "sha256": "a68122d46226aa8d3b46e0fa1510c26637f632d118917c25acbf56a1ac3234e1"
+    },
+    {
+      "id": "fix-20261230-01",
+      "description": "Update XRoar-AI to 237f509e (1.14.0) to match real CoCoIO W5100S CLOSE (no-FIN) and soft-reset register persistence. No reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/update-xroar-ai-cocoio-close.sh",
+      "sha256": "8be69da3a482c114138e27fe02ba2285aab6f0556ae0e18d6c94cbc81430cd17"
     }
   ]
 }

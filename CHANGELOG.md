@@ -1,3 +1,7 @@
+# December 30, 2026 — XRoar-AI CoCoIO W5100S parity fix (2026123001)
+
+Update **2026123001** updates **XRoar-AI** to `237f509e` (`1.14.0`, `fix-20261230-01`, superseding `fix-20261227-01`, `fix-20261227-03`, and `fix-20261227-05`) to match real CoCoIO Wiznet W5100S hardware behavior on socket `CLOSE` without prior `DISCON` (no-FIN) and register persistence across CoCo soft reset, while retaining CoCoSDC / SDC-2 (`V0215`, `SDCX 1.35` / `SDCX2`, `sdcdos.rom` Bank `@0` binding), CoCoIO MPI coexistence, and stock flash defaults. Existing settings, disks, and earlier fixes are retained; no reflash is needed.
+
 # December 27, 2026 — XRoar-AI SDCX 1.35 fix (2026122707)
 
 Update **2026122707** updates **XRoar-AI** to `5f7eede5` (`1.14.0`, `fix-20261227-05`, superseding `fix-20261227-01` and `fix-20261227-03`) to fix `SDCX 1.35` raw 11-byte FAT 8.3 host lookups that caused `INVALID DISK` when highlighting `.DSK` images in `CoCoSDC / SDC-2` emulation, while retaining `SDC-2` (`V0215`) LFN/`LAUNCHROM` support, `sdcdos.rom` Bank `@0` binding (`fix-20261227-04`), CoCoIO MPI coexistence, and stock flash defaults. Existing settings, disks, and earlier fixes are retained; no reflash is needed.

@@ -1,4 +1,4 @@
-**Current existing-card update: 2026122707.** Updates XRoar-AI (`1.14.0`, `5f7eede5`) to fix SDCX 1.35 raw 11-byte 8.3 host SD lookups alongside CoCoSDC / SDC-2 (`V0215`) cartridge emulation, persistent flash banks, streaming, `sdcdos.rom`, and CoCoIO MPI coexistence under **XRoar (AI-enabled)**. Update Launcher/build scripts, then apply CoCo-Pi fixes.
+**Current existing-card update: 2026123001.** Updates XRoar-AI (`1.14.0`, `237f509e`) to match real CoCoIO W5100S no-FIN `CLOSE` and soft-reset register persistence alongside CoCoSDC / SDC-2 (`V0215`, `SDCX 1.35`, `SDCX2`), persistent flash banks, streaming, `sdcdos.rom`, and CoCoIO MPI coexistence under **XRoar (AI-enabled)**. Update Launcher/build scripts, then apply CoCo-Pi fixes.
 
 # CoCo-Pi
 
