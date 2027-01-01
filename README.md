@@ -1,4 +1,4 @@
-**Current existing-card update: 2026123001.** Updates XRoar-AI (`1.14.0`, `237f509e`) to match real CoCoIO W5100S no-FIN `CLOSE` and soft-reset register persistence alongside CoCoSDC / SDC-2 (`V0215`, `SDCX 1.35`, `SDCX2`), persistent flash banks, streaming, `sdcdos.rom`, and CoCoIO MPI coexistence under **XRoar (AI-enabled)**. Update Launcher/build scripts, then apply CoCo-Pi fixes.
+**Current existing-card update: 2027010101.** Updates XRoar-AI (`1.14.0`, `a2f5b57a`) with CoCoSDC / SDC-2 edge-case parity (`$C0` bank select `'0'–'7'`, `$D0 #` disk-set mount, post-exit `'V'` reply read, stream-latch resilience, RTC invalid-date validation) and tighter RS-DOS `$FF40–$FF4F` P2 decode alongside CoCoIO W5100S parity, persistent flash banks, `sdcdos.rom`, and CoCoIO MPI coexistence under **XRoar (AI-enabled)**. Update Launcher/build scripts, then apply CoCo-Pi fixes.
 
 # CoCo-Pi
 

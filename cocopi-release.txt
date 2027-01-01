@@ -1,1 +1,1 @@
-CoCo-Pi XRoar-AI CoCoIO W5100S parity fix (2026-12-30)
+CoCo-Pi XRoar-AI CoCoSDC/SDC-2 parity fix (2027-01-01)

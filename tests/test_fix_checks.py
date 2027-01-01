@@ -49,13 +49,15 @@ class LegacyFixChecks(unittest.TestCase):
             old_script = fixes_dir / "update-xroar-ai.sh"
             mid_script = fixes_dir / "update-xroar-ai-cocosdc.sh"
             prev_script = fixes_dir / "update-xroar-ai-sdcx83.sh"
-            new_script = fixes_dir / "update-xroar-ai-cocoio-close.sh"
+            prev2_script = fixes_dir / "update-xroar-ai-cocoio-close.sh"
+            new_script = fixes_dir / "update-xroar-ai-sdc2-parity.sh"
             old_script.write_text('#!/bin/bash\nif [[ ${1:-} == --check ]]; then exit 1; fi\nexit 0\n')
             mid_script.write_text('#!/bin/bash\nif [[ ${1:-} == --check ]]; then exit 1; fi\nexit 0\n')
             prev_script.write_text('#!/bin/bash\nif [[ ${1:-} == --check ]]; then exit 1; fi\nexit 0\n')
+            prev2_script.write_text('#!/bin/bash\nif [[ ${1:-} == --check ]]; then exit 1; fi\nexit 0\n')
             new_script.write_text('#!/bin/bash\nif [[ ${1:-} == --check ]]; then exit 0; fi\nexit 0\n')
             release = {
-                "sequence": 2026123001,
+                "sequence": 2027010101,
                 "name": "fixture",
                 "payloads": {},
                 "fixes": [
@@ -79,6 +81,12 @@ class LegacyFixChecks(unittest.TestCase):
                     },
                     {
                         "id": "fix-20261230-01",
+                        "script": str(prev2_script.relative_to(home)),
+                        "description": "cocoio-close xroar-ai fixture",
+                        "sha256": hashlib.sha256(prev2_script.read_bytes()).hexdigest(),
+                    },
+                    {
+                        "id": "fix-20270101-01",
                         "script": str(new_script.relative_to(home)),
                         "description": "new xroar-ai fixture",
                         "sha256": hashlib.sha256(new_script.read_bytes()).hexdigest(),
@@ -86,12 +94,12 @@ class LegacyFixChecks(unittest.TestCase):
                 ],
             }
             (home / "update").mkdir(parents=True)
-            (home / "update/cocopi-fixes.txt").write_text("fix-20261227-01\nfix-20261227-03\nfix-20261227-05\n")
+            (home / "update/cocopi-fixes.txt").write_text("fix-20261227-01\nfix-20261227-03\nfix-20261227-05\nfix-20261230-01\n")
             with patch.dict(os.environ, HOME=str(home)):
                 u.apply_fixes(home, release)
             self.assertEqual(
                 (home / "update/cocopi-fixes.txt").read_text().splitlines(),
-                ["fix-20261227-01", "fix-20261227-03", "fix-20261227-05", "fix-20261230-01"],
+                ["fix-20261227-01", "fix-20261227-03", "fix-20261227-05", "fix-20261230-01", "fix-20270101-01"],
             )
 
 

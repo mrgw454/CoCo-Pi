@@ -1,3 +1,7 @@
+# January 1, 2027 — XRoar-AI CoCoSDC / SDC-2 parity fix (2027010101)
+
+Update **2027010101** updates **XRoar-AI** to `a2f5b57a` (`1.14.0`, `fix-20270101-01`, superseding `fix-20261227-01`, `fix-20261227-03`, `fix-20261227-05`, and `fix-20261230-01`) with CoCoSDC / SDC-2 edge-case parity (`$C0` bank select `'0'–'7'`, `$D0 #` disk-set mount, post-exit `'V'` version reply read, continuous streaming resilience across brief latch changes, and RTC invalid-date validation) plus tighter RS-DOS `$FF40–$FF4F` P2 decode for Multi-Pak Interface coexistence, while retaining CoCoIO W5100S parity, `SDCX 1.35` / `SDCX2`, `sdcdos.rom` Bank `@0` binding, and stock flash defaults. Existing settings, disks, and earlier fixes are retained; no reflash is needed.
+
 # December 30, 2026 — XRoar-AI CoCoIO W5100S parity fix (2026123001)
 
 Update **2026123001** updates **XRoar-AI** to `237f509e` (`1.14.0`, `fix-20261230-01`, superseding `fix-20261227-01`, `fix-20261227-03`, and `fix-20261227-05`) to match real CoCoIO Wiznet W5100S hardware behavior on socket `CLOSE` without prior `DISCON` (no-FIN) and register persistence across CoCo soft reset, while retaining CoCoSDC / SDC-2 (`V0215`, `SDCX 1.35` / `SDCX2`, `sdcdos.rom` Bank `@0` binding), CoCoIO MPI coexistence, and stock flash defaults. Existing settings, disks, and earlier fixes are retained; no reflash is needed.

@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "sequence": 2026123001,
-  "name": "CoCo-Pi XRoar-AI CoCoIO W5100S parity fix (2026-12-30)",
-  "launcher_revision": "b904d3c2b84c5513d02309d5cd1434ee830d321f",
+  "sequence": 2027010101,
+  "name": "CoCo-Pi XRoar-AI CoCoSDC/SDC-2 parity fix (2027-01-01)",
+  "launcher_revision": "9646f8e8d34ce37bccb973c486c97095e9da970a",
   "update_repository": "https://github.com/mrgw454/CoCo-Pi",
   "update_branch": "main",
   "payloads": {
-    "scripts.tar.gz": "7e8d969f8faa2ef95fc670638e73fe3839ce760435f8e697888f774d6737ed2a",
-    "source.tar.gz": "951ca977ed7eb47a1baef6048ce5f39501e28581cbf72ece8d238de98d10b2db"
+    "scripts.tar.gz": "0b16f213dbe0f07c0ff0e2f05017cc06f0085c0373b91e919c36e61649edf3f3",
+    "source.tar.gz": "3e24ebef64024e9c4a9ce4bd1c72e8ac185dcdfc61a1b196fe1e06cceb5d106d"
   },
   "downloads": {
-    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026123001/7e8d969f8faa2ef95fc670638e73fe3839ce760435f8e697888f774d6737ed2a/scripts.tar.gz",
-    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2026123001/951ca977ed7eb47a1baef6048ce5f39501e28581cbf72ece8d238de98d10b2db/source.tar.gz"
+    "scripts.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2027010101/0b16f213dbe0f07c0ff0e2f05017cc06f0085c0373b91e919c36e61649edf3f3/scripts.tar.gz",
+    "source.tar.gz": "https://downloads.coco-pi.net/coco-pi/updates/2027010101/3e24ebef64024e9c4a9ce4bd1c72e8ac185dcdfc61a1b196fe1e06cceb5d106d/source.tar.gz"
   },
   "changes": [
-    "Update XRoar-AI to 237f509e (fix-20261230-01) to match real CoCoIO W5100S CLOSE (no-FIN) and soft-reset register persistence.",
-    "Retain CoCoSDC / SDC-2 (SDCX 1.35 / SDCX2), sdcdos.rom bank 0 binding, CoCoIO MPI coexistence, and stock flash defaults."
+    "Update XRoar-AI to a2f5b57a (fix-20270101-01) with CoCoSDC / SDC-2 edge-case parity and tighter RS-DOS P2 decode for MPI coexistence.",
+    "Retain CoCoIO W5100S parity, CoCoSDC / SDC-2 (SDCX 1.35 / SDCX2), sdcdos.rom bank 0 binding, and stock flash defaults."
   ],
   "fixes": [
     {
@@ -179,6 +179,12 @@
       "description": "Update XRoar-AI to 237f509e (1.14.0) to match real CoCoIO W5100S CLOSE (no-FIN) and soft-reset register persistence. No reboot or reflash required.",
       "script": "scripts/cocopi-fixes/update-xroar-ai-cocoio-close.sh",
       "sha256": "8be69da3a482c114138e27fe02ba2285aab6f0556ae0e18d6c94cbc81430cd17"
+    },
+    {
+      "id": "fix-20270101-01",
+      "description": "Update XRoar-AI to a2f5b57a (1.14.0) with CoCoSDC / SDC-2 edge-case parity and tighter RS-DOS P2 decode for MPI coexistence. No reboot or reflash required.",
+      "script": "scripts/cocopi-fixes/update-xroar-ai-sdc2-parity.sh",
+      "sha256": "9aa069d0d2350bde8a46a270d230f1f81204755e59942b6b80ce43b49df0e697"
     }
   ]
 }
